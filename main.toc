@@ -7,7 +7,7 @@
 \contentsline {chapter}{\numberline {4}Requirements}{8}{chapter.4}%
 \contentsline {section}{\numberline {4.1}User Requirements}{8}{section.4.1}%
 \contentsline {subsection}{\numberline {4.1.1}Glossary of Relevant Domain Language}{9}{subsection.4.1.1}%
-\contentsline {subsection}{\numberline {4.1.2}User Groups}{9}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.2}User Groups}{10}{subsection.4.1.2}%
 \contentsline {subsection}{\numberline {4.1.3}Project Context}{10}{subsection.4.1.3}%
 \contentsline {subsection}{\numberline {4.1.4}Functional Requirements}{10}{subsection.4.1.4}%
 \contentsline {subsubsection}{Project Scope (Use Case Diagram)}{11}{subsection.4.1.4}%

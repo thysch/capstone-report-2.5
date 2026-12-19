@@ -13,66 +13,66 @@ The user requirements in the following sections represent how users will interac
 \begin{table}[H]
 \centering
 \small
-\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{4.2cm}X@{}}
-\toprule
-Term & Definition \\
-\midrule
+\begin{tabularx}{\textwidth}{|l|X|}
+\hline
+\textbf{Term} & \textbf{Definition} \\
+\hline
 App Settings Configuration File &
 The configuration JSON file which contains machine independent user settings for the application. \\
-
+\hline
 Crackle &
 The change in Snap over time (5th derivative of position). \\
-
+\hline
 Handler Component &
 An individual, primary component of the automated test handler such as the Pick and Place Handler, Shuttle, or Test Site. \\
-
+\hline
 Jerk &
 The change in acceleration over time (3rd derivative of position). \\
-
+\hline
 Machine Recipe Configuration File &
 The machine-specific configuration JSON file which is used to define the custom configuration of an automated test handler. \\
-
+\hline
 Motion Profile &
 A description of the change in position, velocity, or acceleration over time which defines how a mechanical component moves linearly. \\
-
+\hline
 Nozzle &
 The component which is attached to the pick and place head. It is used to pick up and place devices using controlled suction. Multiple nozzles may be used in conjunction for larger devices. \\
-
+\hline
 Pick and Place Handler &
 A 2-axis gantry system which is used to move the pick and place head in order to transport cookie samples throughout the machine. \\
-
+\hline
 Pick and Place Head &
 The component which is moved by the X and Y axes of the pick and place handler. Typically has an array of $4\times2$ nozzles which can change its pitch and extend and retract vertically at some stroke. \\
-
+\hline
 Pocket &
 A depression in some component which is designed to hold a cookie sample of a certain size. \\
-
+\hline
 Pop &
 The change in Crackle over time (6th derivative of position). \\
-
+\hline
 Test Cookie &
 The components which are processed by the automated test handler. Each device is typically a rectangular sample in the range of $3\times3$\,mm to $110\times110$\,mm, with heights ranging from 1\,mm to 22\,mm. \\
-
+\hline
 Automated Test Handler (aka ``Machine'') &
 The top-level machine which tests and sorts cookie samples. \\
-
+\hline
 Snap &
 The change in Jerk over time (4th derivative of position). \\
-
+\hline
 Testing Station &
 A component of the automated test handler which is used to test devices using visual inspection or electrical testing. \\
-
+\hline
 Tray &
 A flat plastic rectangular block with shallow pockets which holds the cookie samples. Used for input of components and output sorting. \\
-
+\hline
 UPH &
 Units Per Hour -- a metric of efficiency in industrial equipment. \\
-\bottomrule
+\hline
 \end{tabularx}
 \caption{Glossary of Terms.}
 \label{tab:glossary}
 \end{table}
-
+\pagebreak
 \subsection{User Groups}
 
 \begin{itemize}
