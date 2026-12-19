@@ -93,26 +93,27 @@
 \contentsline {section}{\numberline {8.2}Test Case Designs}{47}{section.8.2}%
 \contentsline {section}{\numberline {8.3}Test Execution Reports}{47}{section.8.3}%
 \contentsline {section}{\numberline {8.4}Meeting Functional Requirements}{47}{section.8.4}%
-\contentsline {section}{\numberline {8.5}Meeting Non-Functional Requirements}{47}{section.8.5}%
-\contentsline {chapter}{\numberline {9}Challenges \& Open Issues}{48}{chapter.9}%
-\contentsline {section}{\numberline {9.1}Challenges Faced in Requirements Engineering}{48}{section.9.1}%
-\contentsline {section}{\numberline {9.2}Challenges faced in System Development}{48}{section.9.2}%
-\contentsline {section}{\numberline {9.3}Open Issues \& Ideas for Solutions}{49}{section.9.3}%
-\contentsline {chapter}{\numberline {10}System Manuals}{50}{chapter.10}%
-\contentsline {section}{\numberline {10.1}Instructions for System Development}{50}{section.10.1}%
-\contentsline {subsection}{\numberline {10.1.1}How to set up development environment}{50}{subsection.10.1.1}%
-\contentsline {subsection}{\numberline {10.1.2}Notes on system further extension}{52}{subsection.10.1.2}%
-\contentsline {section}{\numberline {10.2}Instructions for System Deployment}{52}{section.10.2}%
-\contentsline {subsection}{\numberline {10.2.1}Platform Requirements}{52}{subsection.10.2.1}%
-\contentsline {subsection}{\numberline {10.2.2}System Installation}{52}{subsection.10.2.2}%
-\contentsline {section}{\numberline {10.3}Instruction for System End Users}{53}{section.10.3}%
-\contentsline {chapter}{\numberline {11}Conclusion}{54}{chapter.11}%
-\contentsline {section}{\numberline {11.1}Achievement}{54}{section.11.1}%
-\contentsline {section}{\numberline {11.2}Lessons Learned}{54}{section.11.2}%
-\contentsline {section}{\numberline {11.3}Acknowledgment}{54}{section.11.3}%
-\contentsline {chapter}{\numberline {12}References}{56}{chapter.12}%
-\contentsline {chapter}{\numberline {A}Appendix U --- Use Cases}{57}{appendix.A}%
-\contentsline {chapter}{\numberline {B}Appendix R --- Requirements}{74}{appendix.B}%
-\contentsline {chapter}{\numberline {C}Appendix T / TE --- Testing}{94}{appendix.C}%
-\contentsline {section}{Appendix TE --- Test Execution Reports}{113}{section*.32}%
-\contentsline {chapter}{\numberline {D}Appendix PM --- Project Management Report}{129}{appendix.D}%
+\contentsline {section}{\numberline {8.5}Meeting Non-Functional Requirements}{48}{section.8.5}%
+\contentsline {chapter}{\numberline {9}Challenges \& Open Issues}{49}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Challenges Faced in Requirements Engineering}{49}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Challenges faced in System Development}{49}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Open Issues \& Ideas for Solutions}{50}{section.9.3}%
+\contentsline {chapter}{\numberline {10}System Manuals}{51}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Instructions for System Development}{51}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}How to set up development environment}{51}{subsection.10.1.1}%
+\contentsline {subsection}{\numberline {10.1.2}Notes on system further extension}{53}{subsection.10.1.2}%
+\contentsline {section}{\numberline {10.2}Instructions for System Deployment}{53}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Platform Requirements}{53}{subsection.10.2.1}%
+\contentsline {subsection}{\numberline {10.2.2}System Installation}{53}{subsection.10.2.2}%
+\contentsline {section}{\numberline {10.3}Instruction for System End Users}{54}{section.10.3}%
+\contentsline {chapter}{\numberline {11}Conclusion}{55}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Achievement}{55}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Lessons Learned}{55}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Acknowledgment}{55}{section.11.3}%
+\contentsline {chapter}{\numberline {12}References}{57}{chapter.12}%
+\contentsline {chapter}{\numberline {A}Appendix U --- Use Cases}{58}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Appendix R --- Requirements}{75}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Appendix T --- Testing}{95}{appendix.C}%
+\contentsline {section}{Appendix TE --- Test Execution Reports}{115}{section*.32}%
+\contentsline {chapter}{\numberline {D}Appendix TE --- Test Execution Reports}{131}{appendix.D}%
+\contentsline {chapter}{\numberline {E}Appendix PM --- Project Management Report}{147}{appendix.E}%
