@@ -1,0 +1,56 @@
+\chapter{Exploratory Studies}
+
+\section{Relevant Development Frameworks}
+
+\subsection{Framework Exploration}
+
+Our main concern would be having a cross-platform application that would work on MacOS, Linux and Windows 11 as each member of our development team all work on different operating systems. We also had to consider a graphical engine that would work under the same cross-platform requirement. This cross-platform vastly reduced our selection pool as the Sponsor's proposal had a list of available recommended technology stack. Most of the recommended technology was primarily for enterprise level software, which gravitated toward Windows OS only applications. The graphical UI and game engine was impacted by our internal team requirement so our choice was really to go with Avalonia with Silk.net, or Avalonia with Godot.
+
+Our first prototype was done to figure which UI and graphical technology stack would work well with our cross-platform requirement. We had attempted to use Avalonia purely as both UI and graphical output. However, we found the Avalonia was limited in its graphical functionality to be limited in its animation. The first real combination was using Avalonia with Silk.net, which proved to be successful. The major downside with using Silk .net was the significant involvement of having to design our graphical models of the system. Therefore, we tried another combination of Avalonia and Godot that we found to be feasible; but, it had one major caveat in that we had to separate the game engine from the Avalonia and we could not embed Godot within Avalonia.
+
+Our next prototype ended up using Godot as both UI and graphical engine for our simulation, which worked out quite well. We are still testing many different functions and we were also able to establish a link between our machine model and the graphical interfaces that Godot allows us to use C\# and .Net for much of our machine model and event handling. This allows us the benefit to keep our visual and logical layer seperate. We are currently seeking more information from prototyping for this setup using GDScript for most of our UI and graphical layers and C\# for the machine model. We mainly need to ensure that Godot can provide the same level of UI controls that Avalonia has once performed.
+
+\subsection{Main Development tools}
+
+The main tools for development will require Godot version 4 with the most updated version being Godot 4.7.2 and your choice of C\# IDE development. Godot offers two versions with either pure GDscript or GDscript with C\#. I would recommend using the one with GDscript and C\# for the additional flexibility. Once you got both IDEs, this would be the minimum setup for development for our project.
+
+Using Godot along with C\# proved to be tricky at first due to how we need to connect the two separate languages and be able to link the C\# files into the Godot engine. For myself, this involved using an IDE for C\# and using another separate Godot IDE application for GDScript for testing and building the visual layer. Godot requirement us to setup of nodes within their system to allow it to connect to our C\# files, which was quite easy. However, there is another caveat for this combination. This required us to use GDscript libraries within our C\# code to allow classes and functions to properly communicate with GDscript, so this could be a limitation later on in development.
+
+The C\# has some flexibility in terms with using an IDE and it requires using the .Net framework. This creates a unique situation where we need to link Godot to our IDE and this can be accomplished by going into the Godot editor and linking it to an external IDE either with Visual Studios, or JetBrains Rider as the external IDE. In VScode, the situation is a bit more difficult as there are additional steps that we need to take to allow for debugging. The best choice for ease of integration with Godot for debugging is to use either JetBrain Rider or Microsoft Visual Studios. Many users may prefer to use VScode and the full instruction for setting up development for each of the mentioned IDE is listed in section 10.1 Instructions for System Development.
+
+\section{Relevant Solution Techniques}
+
+\subsection{Choice to use Godot}
+
+Godot is an open source game engine that is available to multiple operating systems and it uses the MIT license. The MIT license is well suited for enterprise software development as it does not require us to open-source our final product and enables the sponsor to maintain its proprietary information from the public. The major benefit is that we have no copyleft obligation and we can modify and use their software within our application without having to release our code. Another benefit is that we are also allowed to sell, sublicense and distribute our software application with Godot. The only major limitation is that we must include the original copyright notice for using Godot, and we are also not able to obtain a patent under this license. Another limitation is the small legal issue that the sponsor will also need to review this license to ensure it does not interfere with their objectives for this project.
+
+We can mitigate any issues with using Godot by ensuring that most of our software application is developed in C\# and only having critical UI and graphical elements coded in GDScript. This should allow the sponsor if they choose to go with a different UI or graphical technology option if they find Godot or its MIT license to be insufficient for their needs. Earlier, our team had wanted to build the entire development using purely GDscript, which could be a problem for an enterprise company who may seek an alternative for their needs. It should be imperative that we keep the most of our software in C\# to allow the sponsor the freedom to choose new UI and graphical elements once the project is completed.
+
+Some of the useful features found in Godot is the GDExtension that allow developers to integrate external libraries specifically targeting C++ and C\# languages that are prevalent in game development. Godot uses a hierarchy of nodes which can be attached to classes within the C\# libraries and files. This provides a useful interface between GDScript and C\# for developers to utilize. The only downside is that development will be split between C\# and GDScript. Godot is also flexible in that it does not limit us to GDscript language within their development process. Godot IDE offers a C\# version that allows developments to use C\# instead of GDScript if they prefer using a singular language across the entire development.
+
+Godot's graphics engine uses either OpenGL, Direct3d, or Vulkan that enables it to be cross-platform compatible with many different operating systems and it includes some mobile OS's as well. Another major feature of the game engine is that it offers an in-house physics engine that should allow us to create physics based animation sequences if we decide it is appropriate to do so.
+
+GDScript is a built-in language specifically for Godot and it is a high level language that is similar to Python. It is also a gradually typed programming language that allows for static and dynamic types. Its C++ backend can apply optimizations that can increase its performance significantly. For long-term prospects, its language is still under support by the maintainers and we should expect continued support in the long-term.
+
+\subsection{Required Algorithms}
+
+Several algorithms will be necessary for the simulation layer of this project including Pick Algorithms and Motion Profiles. Pick algorithms will be used to determine which chips the pick and place head will pick up when it travels to the input tray, as well as how chips are placed in output trays. Possible pick algorithms include Row Scan, Nearest Neighbor, or Clustering. These algorithms will be abstracted for the user, with custom algorithm scripting as an option for more advanced users. If our pick algorithms are advanced enough, they may provide additional functionality to the handler such as the option to continue operation even if one of the 8 nozzles fails.
+
+Motion profiles required for this project will describe how a linear axis is traversed based on position, velocity, and acceleration. Possible motion profiles include Trapezoidal, S-curve (See Figure~\ref{fig:scurve}), or Snap-based motion profiles. Trapezoidal is typically the fastest motion profile, while S-curve and Snap-based introduce limits on an object's acceleration to avoid sudden jerks which can damage components. Similar to the pick algorithms, we plan to abstract these profiles for users while providing scripting capabilities for more advanced users.
+
+Motion profiles will be defined using industry standard motion algorithms such as limiting Jerk or Snap. Jerk is defined as the change in acceleration over time while Snap is defined as the change in Jerk over time. By defining motion profiles based on these factors, we can reduce the risk of damaging components. We may also include the possibility of asymmetrical motion profiles and a visual editor to define custom motion profiles for advanced users who do not want to use scripting.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{fig_scurve.png}
+\caption{Example of an S-curve motion profile.}
+\label{fig:scurve}
+\end{figure}
+
+Another related feature to motion profiles is movement blending. This will allow users to configure the timings of when movements are executed in order to optimize the cycle time. For example the pick and place nozzles might be able to begin moving vertically 50 ms before the pick and place head reaches its XY horizontal destination, which can save cycle time and increase UPH. Similarly, options such as Edge-Pick might allow users to configure picking up a chip from the closest corner to the Pick and Place head's current location, rather than always picking up a chip from the center.
+
+\section{Broader Impact}
+
+Outside of the sponsor's internal personnel, the digital twin simulation could be beneficial for current and future end-users or customers of the sponsor. One of the primary benefits is reducing the time and expense associated with physical prototyping. Evaluating a new machine configuration can require changes to physical equipment, testing, and adjustments in the production process. A digital simulation allows the sponsor to utilize the system to help set up optimal configurations. Many end-users may also benefit from being able to preview machine configurations and workflows before having to purchase or install equipment. Simulation can also help teams identify bottlenecks and compare alternate workflows.
+
+End-users can benefit as stopping the physical test system can disrupt production that can be detrimental to the business. Allowing end-users to test their configuration within a simulation can be beneficial as it reduces the time that the pick and place handler system has to be out of operation. The end-user does not need to spend their time setting up new configuration with physical systems as it can reduce throughput of their production.

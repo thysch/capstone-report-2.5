@@ -1,0 +1,254 @@
+\chapter{System Design}
+
+\section{Architectural Design}
+
+\subsection{High Level Architectural Overview}
+
+The architectural design reflects the sponsor's requirement to keep 5 distinct layers within the system. The graphical application layer will utilize MVVM design pattern for allowing the graphical layer to communicate with the States and Event layers. The visualization layer is part of Godot's Scene graph that relies on a series nodes, polygon2D, and Canvas functionality within Godot. The simulation layer will utilize a few other patterns to help with event driven design. The State/Events layer may use the EDA pattern with publisher and subscriber. The Domain/Machine layer may use the DDD and composite pattern.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.60\textwidth]{images/image118.png}
+\caption{High Level Architecture Design Diagram.}
+\label{fig:arch-overview}
+\end{figure}
+
+\subsection{High Level Overview of the Presentation (Graphical) Layer}
+
+The presentation layer remains independent from the core simulation logic and is driven entirely by state and domain events. As events occur within the simulation, the presentation layer updates to provide real-time representation of the system (See Figure~\ref{fig:arch-overview}, shown above). The Godot user interface enables users to interact with the digital twin by issuing commands, which are processed by underlying simulation and reflected through following state and event updates (See Figure~\ref{fig:mvvm}, shown below).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{images/image122.png}
+\caption{MVVM Presentation Architecture Diagram.}
+\label{fig:mvvm}
+\end{figure}
+
+\section{Structural Design}
+
+\subsection{Layered Architecture Diagram}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{images/image42.png}
+\caption{Layered Architecture Diagram.}
+\label{fig:layered-arch}
+\end{figure}
+
+The layered architecture design shown above in figure~\ref{fig:layered-arch}. This diagram has all the major elements working together as the structural basis of the system. The configuration layer involves JSON files used as inputs into this layer which is then checked by the JSON validation schema. After the validation process, the JSON DTOs are then fed into the factory/mapper style to construct domain entities for the machine system. The simulation facade as it is aptly named uses the facade pattern to act as a single point of access for public integration boundary. It is involved with UI commands, system commands, configuration, read models, and test or setup support. It allows for a facade safe access without exposing the internal system to the public. The facade layer interfaces with the command layer which allows for system commands. The runtime engine layer owns the time progression and execution allowing for starting, pausing and other time based commands. The Domain model consists of a variety of patterns to help establish the entities, components, events, motion profile, machine states, and rules of the system. The visualization layer involves consuming snapshots and having Godot render the graphics. The events are based on the event driven architecture that allows for state transitions to publish simulation events and are largely associated with the domain layer.
+
+\Needspace{285pt}
+\subsection{Machine Model Diagram}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image124.png}
+\caption{Machine Model Diagram.}
+\label{fig:machine-model}
+\end{figure}
+
+The core domain machine model uses aggregate relationships for the majority of the relationships within this domain. This allows for looser coupling so that the main system is less impacted by the various components and allows a greater degree of customization. There are some composite relationships for the internal components for example the handler requires rails for movement and the samples cannot exist solely on their own without being inside of a tray. The domain layer also includes; entity identity, state transitions, tray contents, cookie results, station occupancy, handler-held samples, conveyor tray positions, inspection service requests and resource or business constraints. The critical facet is that the domain remains independent from Godot and does not use types such as Node, Node2, or Vector2 to allow it to be wrapped in other graphics engines.
+
+\Needspace{250pt}
+\subsection{Simulation Engine Design}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\linewidth]{images/image15.png}
+\caption{Simulation Engine Diagram.}
+\label{fig:simulation-engine}
+\end{figure}
+
+The simulation engine acts as the bridge to the simulation facade and machine view. The engine allows the Godot node to remain decoupled from the entire internal system. If another developer chooses another engine, they would only need to change the simulation engine file and the machine view files. The simulation facade hides all the system's internals from Godot and keeps much of the system hidden and helps decouple Godot from knowing the internal business logic. The model view pattern is part of the machine view which allows subscribers to snapshots and events to remain passive observers. This is facilitated by the simulation engine which polls the simulation on each tick to keep the graphics synchronized. The simulation controller is in charge of the system's time, logic for time based commands and drives the system forward. The cookie test machine is the domain layer as discussed earlier above.
+
+\Needspace{175pt}
+\subsection{Runtime Design}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image55.png}
+\caption{Runtime Design Diagram.}
+\label{fig:runtime-design}
+\end{figure}
+
+The runtime diagram shown above in Figure~\ref{fig:runtime-design} demonstrates how the simulation controller interacts with various elements of the system. The main purpose of the controller is to maintain time progression and runtime execution. Its responsibilities include; starting, pausing, and resetting the simulation. Its other responsibilities include processing queued commands, updating runtime state. The controller also is involved in advancing station processing, simulation time, handler motion and conveyor motion. It also keeps simulation time independent of rendering time as well. The runtime is deterministic as it has a fixed tick duration, command ordering, deterministic motion calculations and explicit state transitions.
+
+\Needspace{150pt}
+\subsection{Command Design}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image127.png}
+\caption{Command Design Diagram.}
+\label{fig:command-design}
+\end{figure}
+
+The command elements of the system use the command pattern to allow commands to act as an object that can be passed along. The command bus is used for routing the commands through the handler which affects the domain elements. The command bus acts as a lightweight mediator and it decouples callers from concrete command handler implementations.
+
+\Needspace{230pt}
+\subsection{Snapshot Design}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image75.png}
+\caption{Snapshot Design Diagram.}
+\label{fig:snapshot-design}
+\end{figure}
+
+Our snapshot design allows external consumers to receive immutable DTOs rather than direct domain objects. This implements a read-model pattern that allows objects to not expose themselves. This separation prevents presentation, diagnostics, replay, and analytics systems from mutating simulation state directly. The snapshots allow for elements that render graphics to subscribe to them and update the visuals accordingly.
+
+\Needspace{440pt}
+\subsection{Visualization Design}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.62\linewidth]{images/image89.png}
+\caption{Visualization Design Diagram.}
+\label{fig:visualization-design}
+\end{figure}
+
+The visual design of this system uses the Model-View-ViewModel that allows for separation between the graphical representation and the core business logic. This is achieved by having the snapshot pattern publish snapshots DTOs to allow for the viewer to subscribe to these DTOs. These DTOs allow for the viewer to update the visuals from a polling action by the simulation engine.
+
+\Needspace{600pt}
+\subsection{Component Design}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth,height=0.80\textheight,keepaspectratio]{images/image101.png}
+\caption{Component Design Diagram.}
+\label{fig:component-design}
+\end{figure}
+
+\Needspace{405pt}
+\section{User Interface Design}
+
+\Needspace{360pt}
+\subsection{Current UI Implementation}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image37.png}
+\caption{Early UI Design Example.}
+\label{fig:early-ui}
+\end{figure}
+
+The UI interface in our demo implementation and smoketest has the core time UI in place, however we plan on implementing the decreasing of time and fast-forward controls. Additionally, we also plan on allowing machine configuration in later stages that we will continue into the next semester.
+
+\Needspace{430pt}
+\subsection{Current UI Design}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.64\linewidth]{images/image9.png}
+\caption{UI Design Diagram.}
+\label{fig:current-ui}
+\end{figure}
+
+The current UI design is shown with Godot UI being the external system that accesses the simulation facade to either initiate system and time commands. It is then handled by the command handlers and the command bus routes those commands to the appropriate domain entities. The commands help drive events and snapshots that feed back into the simulation facade. As mentioned before, the snapshots help drive the visual rendering of the graphics for the user.
+
+\Needspace{255pt}
+\subsection{Future UI Design}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image76.png}
+\caption{Planned UI Design Diagram.}
+\label{fig:planned-ui}
+\end{figure}
+
+The future UI design will work to add additional features to our design as our core design elements are already in place. We plan on implementing the slow time and fast-forward features for the UI controls, we will work on implementing the ability to view selected entities and their details. Another future feature we plan on implementing is the ability for the user to view the event history.
+
+\Needspace{400pt}
+\subsection{Developing UI Design}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image47.png}
+\caption{Developing UI Design Example.}
+\label{fig:developing-ui}
+\end{figure}
+
+A recent iteration of the user interface showing the main workspace, the timeline view, and the sidebars for the component dragging and inspector window. 12 pt Microsoft Segoe font was used to increase the density of the UI and give the application a more industrial theme.
+
+\Needspace{250pt}
+\section{Behavioral Design}
+
+\Needspace{205pt}
+\subsection{State Diagram}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image111.png}
+\caption{State Diagram Design.}
+\label{fig:state-diagram}
+\end{figure}
+
+This diagram defines the legal lifecycle of various entities. The state diagram shows how the simulation controller interfaces with our system. The simulation controller deals with when and how transitions occur. The controller drives these transitions by advancing time for each tick and invoking runtime systems. Each of the components have established states that they can reside in and transition to established states. The pattern used is state enum machines that define what states a machine can transition states by waiting for commands. Together they separate business rules from execution timing.
+
+\Needspace{195pt}
+\subsection{Command State Event Flow Diagram}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image13.png}
+\caption{Command State and Event Flow Design Diagram.}
+\label{fig:command-state-event-flow}
+\end{figure}
+
+The commands, states and events diagram shows how the behavior propagates through the entire system. System and UI commands represent an intent that is sent into the command handler. The command handler interprets the request which they then in turn route it into the domain objects and execute the command request. The domain objects perform the action or behavior, which leads to a state change. Significant events have event publication that can help drive other events in this event driven architecture. The state transitions also issue snapshot DTOs for the visual observer to consume and update the graphics on each tick. This architecture allow us to have a separation of concerns.
+
+\Needspace{450pt}
+\subsection{Event Flow and Runtime Tick Flow}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=0.57\textheight,keepaspectratio]{images/image100.png}
+\caption{Event Flow Diagram.}
+\label{fig:event-flow}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=0.57\textheight,keepaspectratio]{images/image85.png}
+\caption{Runtime Tick Flow Diagram.}
+\label{fig:runtime-tick-flow}
+\end{minipage}
+\end{figure}
+
+These diagrams show how the simulation controller acts as the heartbeat of the simulation. At every tick, it processes commands, advances motion, advances station processing, and updates the simulation time. Throughout these operations, the domain entities change state. The state changes publish events, and the facade pushes the resulting state into snapshots which are consumed by Godot. Whereas, the runtime flow explains when work occurs, the command state event flow explains how requests can become state changes, events and visual results.
+
+\Needspace{450pt}
+\subsection{Station State Diagram and Work Flow Diagram}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=0.57\textheight,keepaspectratio]{images/image94.png}
+\caption{Station State Diagram.}
+\label{fig:station-state}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth,height=0.57\textheight,keepaspectratio]{images/image35.png}
+\caption{Workflow Design Diagram.}
+\label{fig:workflow-design}
+\end{minipage}
+\end{figure}
+
+The station state diagram shows the behavior of the station processes. The station starts off as empty with no tray present, no processing occurring and the station is marked for availability. Once a tray arrives at the station, a command is sent to the station and the station transitions into an occupied state. In this occupied state, the station can proceed to processing the tray of samples and it transitions into a processing state. The runtime finishes the processing and the station transition to complete and then sets the test result. Shortly after the station publishes the completed event and transitions to an empty state.
+
+The workflow diagram demonstrates from the tray's perspective how the workflow behavior of the test machine. The samples are loaded onto the tray and it transitions onto the conveyor. If the station is occupied it will have to wait for the station to empty out so it will be in a waiting state. Once the station releases its current tray, a command is sent to the tray letting it know that the station is now available. An additional command is sent to the conveyor to help advance it into the station where it can transition into a processing or inspection state. When processing is complete, the tray can move into a position along the conveyor to have the handler remove the failed samples into the reject trays. The tray is then released for it to move onto the next station or cycle back after the passing samples are removed.
+
+\section{Design Alternatives \& Decision Rationale}
+
+We had planned to use an Entity Component System (ECS) based on Unity because it was something that we haven't implemented. Some of the major benefits were interesting because the ECS offered us something that was very scalable and high performance. Additionally, ECS sounded like a good fit for our design as it had a root entity that is composed of various components. It was a very promising design that contained a lot of desirable features. However, we ended up rejecting the ECS design as it had too much complexity for our project scale and would have small benefits for us as our simulation was not akin to a game with thousands of entities.
+
+We ended up deciding to separate the domain and simulation engine from Godot so that it could be portable to many different graphical engines. Godot is now designed as a viewer of simulation updates.
+
+The state pattern was something that we also considered during our planning phase. Its main appeal was that it was something we had implemented on another project and it would have helped decouple the system. We ended up rejecting this pattern in favor of enum machine states, as the state pattern would introduce more complexity by adding additional classes. These additional classes would have made it more difficult to manage as we would need to account for more complexity in our codebase. Enum machine states were simple and directly mirrored the actual physical machine states that we were replicating in our simulation. Enum machine states were simple and provided less complexity to our codebase while providing the same goal of separation.
+
+Continuous physics simulation was also considered as part of our design planning phase. We wanted a simulation that directly simulated the physics of movement within the test machine. It seemed attractive for a variety of reasons. In many video games and simulations, physic based simulation was usually a nice feature to have as it introduced realistic movement and replicated true movement of the components. Our team ended up rejecting this design as it would have increased the scope of the project for the time being. From our understanding, factory machines are discrete processes that are deterministic. The test machine that was replicating had extremely reliable operation that introducing physics would have introduced additional randomness and non-determinism within our simulation. We may look into introducing some light physics movement into the system in later development. This would mostly be considered for the handler movement as it has the most active movement profile.

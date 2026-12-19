@@ -1,0 +1,11 @@
+\chapter{Abstract}
+
+Automated cookie test handlers are complex and expensive machines that move devices through various test beds into categorized output trays. In order to fully explore the design space of building these machines, a configurable simulation, or digital twin, can provide key insights into how changes in the machine configuration affect the total throughput.
+
+The objective of this project is to create a configurable simulation of a pick and place semiconductor handler. The simulation should be easy to configure for new users while allowing more advanced users fine control over all aspects of the simulation.
+
+The technology stack will utilize JSON files, C\#, and GDScript to simulate and visualize the semiconductor handler within Godot. The simulation will also support an exposed programming interface, or API, so that the simulation can be interacted with through scripting or IPC in future releases.
+
+The main architecture of the program will be a layered architecture. The bottom layer is the model or simulation layer, which is composed of the data configuration files and the simulation timing and math. The User Interface layer is composed of the UI which includes buttons, various user interface windows, and the visual simulation. The glue binding these layers together is the ViewModel, which will expose the output values of the simulation layer and passively update the View to reflect changes to the simulation.
+
+It is our hope that by leveraging the C\# and scripting capabilities of Godot, we can create a user-friendly and powerful simulation tool that will help in the process of automated test handler design.

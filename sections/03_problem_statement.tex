@@ -1,0 +1,49 @@
+\chapter{Problem Statement}
+
+The development and validation of automated test handlers can require extensive physical prototyping. This approach can be expensive, time-intensive, and prone to operational disruption. In automated test handlers, the interactions between pick and place handlers, software packages, trays, heat treatment, transport mechanisms and testing stations create complex behaviors that can be difficult to analyze through physical testing alone. This Capstone project aims to create a digital twin of automated test handler systems capable of simulating machine operations, visualizing system state and supporting performance analysis. This digital twin system will provide a safe and configurable environment for validating machine designs, evaluating processes, and improving system workflows before real-world implementation.
+
+\section{Business Background}
+
+Automated test handlers are large, expensive, and complex machines that use pick and place heads to move devices through trays and various test beds. The throughput of these machines depends on many interacting factors such as component dimensions, motion profiles, and optimization strategies. Testing new handler configurations on real hardware is a slow and expensive process. Engineers and operators lack an accessible and configurable simulation that can calculate UPH and other related metrics.
+
+Automated cookie test handlers often work with samples such as cookie wafers that are tested during manufacturing using automated equipment known as test handlers.
+
+A test handler is a highly automated machine that transports sample packages through a sequence of operations. Depending on the machine configuration, these operations may include:
+\begin{itemize}
+    \item Loading devices from trays or other input media;
+    \item Positioning and orienting devices;
+    \item Optical inspection;
+    \item Temperature conditioning;
+    \item Electrical testing;
+    \item Sorting devices according to test results;
+    \item Placing devices into output or reject locations.
+\end{itemize}
+
+Modern test handlers contain multiple mechanical mechanisms operating concurrently, including pick-and-place heads, shuttles, elevators, trays, test sites, storage buffers, and inspection stations.
+
+Understanding the operation and material flow through these machines can be challenging because several cookie samples may be moving or processing simultaneously in different areas of the machine.
+
+\section{Needs}
+
+The sponsor would like to investigate a software-based Test Handler Visualizer and Simulator that provides a graphical representation of the machine while also executing a simplified simulation of its operation. This is known as the digital twin platform to create digital representatives of the physical machines and it is commonly used within industrial manufacturing. The digital twin platform is needed by the sponsor and other companies as a method to help reduce unplanned downtime by allowing them to test for failure and inefficiencies. It also allows companies to accelerate various configurations to market by allowing them to utilize the digital platform before committing to the physical setup of their machines. Companies will want to optimize their operational efficiency by testing various configurations without disrupting their physical or real-life operations. This leads to the next need that many companies wish to reduce waste in their operational testing. A digital twin will allow companies to avoid physical testing and reduce wear on their physical machines. With the cost of prototyping reduced by digital twin platforms, it allows companies to gather data needed to make informed decisions on how they would like to set up their machines in the physical realm. This will allow companies like the sponsor and their prospective customers to have data-driven decisions that can benefit them with a number of advantages.
+
+\section{Objectives}
+
+The objective of this project is to design and develop a prototype software application that visually represents the operation of a semiconductor test handler and simulates the movement and processing of cookie samples through the machine.
+
+The application should represent:
+\begin{itemize}
+    \item Cookie samples;
+    \item Storage locations;
+    \item Processing stations;
+    \item Pick-and-place and transport mechanisms;
+    \item Material-flow paths;
+    \item Machine states;
+    \item Package movement through the machine.
+\end{itemize}
+
+Behind the visualization, the application shall contain a simplified simulation engine responsible for maintaining the logical state of the machine and moving cookie samples between stations.
+
+The simulation shall be controllable through both the graphical user interface and defined software APIs.
+
+The resulting prototype should demonstrate how a configurable visualization and simulation framework could be used to represent multiple types of automated test handlers.

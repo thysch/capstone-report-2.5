@@ -1,0 +1,87 @@
+\chapter{System Testing}
+
+\section{Test Automation Framework}
+
+XUnit was used for most of our automated testing. The XUnit testing is a modern Dotnet testing framework that is catered toward C\#, F\# and Visual Basic. It supports .NET 8 or higher and .NETframework 4.7.2 and higher versions [5]. The general framework of XUnit allows for test cases that allow testing for small components of the software. It is helped by having assertions that help validate the results of the test by checking for expected values. XUnit also allows for larger test suites to be developed and to be used for testing. Another benefit is that XUnit allows for creating a test environment and setting up variables and functions for testing certain portions of the code without having the full code reproduced. Many integrated development environments come with some tools to help XUnit get loaded into the IDE through plug-in or extensions. In many situations, developers will need to edit their .csproj project file to include XUnit as part of their test package in order to have it installed in their project environment.
+
+\subsection{Steps for Installing Test Framework}
+
+XUnit can be installed in a variety of ways. Developers should ensure that the project environment file or .csproj or .sln file contains the package references to include XUnit as shown below.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1.00\linewidth]{images/image74.png}
+\caption{XUnit Installation Package Reference.}
+\label{fig:xunit-package-reference}
+\end{figure}
+
+Many integrated development environments will read the project files and load the required xUnit test dependencies as needed. This makes it easier for developers on Visual Studios, Jetbrains Rider and VScode which VScode requires a bit more setup. VScode will require an extension for C\# development kit, which will perform a similar automated configuration setup.
+
+Other methods include the following.
+
+Creating an XUnit project template:
+\begin{enumerate}
+    \item Creating a xUnit test template project. Or use the CLI command \texttt{dotnet new xunit -n ProjectName.Tests}
+\end{enumerate}
+
+Installing xUnit through GUI within project files:
+\begin{enumerate}
+    \item Right click on the project.
+    \item Manage NuGet Packages
+    \item Browse to XUnit
+    \item Selected xUnit
+    \item Install package
+\end{enumerate}
+
+Installing XUnit through CLI commands:
+\begin{enumerate}
+    \item \texttt{dotnet add package xunit}
+    \item \texttt{dotnet add package xunit.runner.visualstudio}
+    \item \texttt{dotnet add package Microsoft.NET.Test.Sdk}
+    \item \texttt{dotnet restore}
+\end{enumerate}
+
+\subsection{Steps for Running Test Cases}
+
+The test cases can be run in two different ways by using either the Test Runner UI or by CLI commands.
+
+\textbf{Test Runner UI}
+\begin{enumerate}
+    \item Ensure the project files contain the package reference to XUnit testing and dependencies have been loaded into the environment.
+    \item Right click on either the test file or test folder.
+    \item Select Run Tests.
+    \item A test runner should populate in another window or tab.
+    \item You can re-run tests by using the test runner tab.
+\end{enumerate}
+
+\textbf{CLI Testing:}
+\begin{enumerate}
+    \item Ensure the project files contain the package reference to XUnit testing and dependencies have been loaded into the environment.
+    \item Open terminal within the project environment or CD into the project folder.
+    \item For basic testing run \texttt{dotnet test}
+    \item Other commands include the following listed below
+    \begin{enumerate}
+        \item \texttt{dotnet test -filter "Name=ClassName"}
+        \item \texttt{dotnet test ProjectName.sln}
+        \item \texttt{dotnet test -v normal}
+        \item \texttt{dotnet test -v detailed}
+        \item \texttt{dotnet test -v diagnostic}
+        \item \texttt{dotnet test -v diagnostic ProjectName.sln}
+    \end{enumerate}
+\end{enumerate}
+
+\section{Test Case Designs}
+
+The test case focused around our different phases in development with most of the testing done with using XUnit testing for most of the our C\# core testing. The team had broken the development into distinct phases with a total of 7 stages. For phase 1 testing, our team focused on mainly the domain aspects of testing. Domain testing involved testing the main test system along with the various components. Within the testing, we focused on various components and their interaction with other components. For phase 2 testing, the focus was on the domain and event testing ensuring all the events were properly published and subscribed by various objects. Phase 3 testing focused on the command system that we had implemented. During this phase, our team checks for the proper commands being broadcast and checks for state transitions. Phase 4 testing was ensuring our runtime system was implemented correctly. We tested the tick and system timer. Additionally, we checked if component motion was advancing as the tick rate was moving along. Phase 5 testing consisted of testing our configuration setup by inputting JSON strings into the test environment and seeing if the JSON validation schema was working by testing invalid and valid configuration. This also included checking if the entities were created by the JSON file with assertion check. Phase 6 tested our simulation facade by having all the commands routed through the facade layer and also testing if we expose the system internal objects to the visual layer. Phase 7 consisted of testing our visual layers by checking if the snapshots and observers were interacting with each other. Our team also did a smoke test check of the visual system to ensure most of our system was able to be mapped into Godot properly.
+
+\section{Test Execution Reports}
+
+The test execution reports will show that all of our tests have passed for all of the phases. During development, our team did not relay errors to the test execution reports as testing documentation was difficult to find on the Capstone website so most of the errors that we have received were not documented. Most of these errors were resolved the same day or within a few days of testing. In total, there are a total of 32 test cases listed in Appendix TE. We have more test cases in our actual development as we had done extensive re-architectural work during development. These test execution cases do represent the most important aspects for our testing stages and they were utilized during our re-architectural work.
+
+\section{Meeting Functional Requirements}
+
+At FML section.
+
+\section{Meeting Non-Functional Requirements}
+
+At our current development phase, our team has not done any non-functional testing for the most part as we are still working on many of the functional requirements. This is because our team has yet to complete the entire simulation as a whole. Our plan is that we will conduct a non-functional testing as the simulation becomes complete with many different parts involved. This will be done mainly within the Godot environment to ensure the system and visuals are on par with the non-function requirements. This will likely be done during the next semester.
