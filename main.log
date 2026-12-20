@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  19 DEC 2026 22:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  19 DEC 2026 23:00
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -611,14 +611,47 @@ Package microtype Info: No adjustment of character kerning.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
-<figures/logo_csusm.png, id=393, 103.38625pt x 60.225pt>
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: letterpaper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(14.45377pt, 585.38747pt, 14.45377pt)
+* v-part:(T,H,B)=(36.135pt, 722.7pt, 36.135pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=585.38747pt
+* \textheight=722.7pt
+* \oddsidemargin=-57.81622pt
+* \evensidemargin=-57.81622pt
+* \topmargin=-73.135pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=59.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+<figures/logo_csusm.png, id=393, 1033.8625pt x 100.375pt>
 File: figures/logo_csusm.png Graphic file (type png)
 <use figures/logo_csusm.png>
-Package pdftex.def Info: figures/logo_csusm.png  used on input line 95.
-(pdftex.def)             Requested size: 131.53082pt x 76.62732pt.
+Package pdftex.def Info: figures/logo_csusm.png  used on input line 96.
+(pdftex.def)             Requested size: 579.5368pt x 56.2678pt.
  [1
 
-{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./figures/logo_csusm.png (PNG copy)>] (./main.toc
+
+{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./figures/logo_csusm.png>] (./main.toc
 LaTeX Font Info:    Trying to load font information for U+msa on input line 1.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
@@ -635,7 +668,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
 <to be read again> 
                    \relax 
 l.59 ....2.4}Runtime Design}{29}{subsection.6.2.4}
-                                                  % [1] [2])
+                                                  % [1
+
+] [2])
 \tf@toc=\write4
 \openout4 = `main.toc'.
 
@@ -657,18 +692,18 @@ Chapter 4.
 [8
 
 ] [9]
-<figures/fig_context_diagram.png, id=544, 1024.82875pt x 389.455pt>
+<figures/fig_context_diagram.png, id=546, 1024.82875pt x 389.455pt>
 File: figures/fig_context_diagram.png Graphic file (type png)
 <use figures/fig_context_diagram.png>
 Package pdftex.def Info: figures/fig_context_diagram.png  used on input line 89.
 (pdftex.def)             Requested size: 446.26582pt x 169.58983pt.
-<figures/fig_use_case_diagram.png, id=545, 901.3675pt x 850.17625pt>
+<figures/fig_use_case_diagram.png, id=547, 901.3675pt x 850.17625pt>
 File: figures/fig_use_case_diagram.png Graphic file (type png)
 <use figures/fig_use_case_diagram.png>
 Package pdftex.def Info: figures/fig_use_case_diagram.png  used on input line 102.
 (pdftex.def)             Requested size: 446.26582pt x 420.92287pt.
  [10 <./figures/fig_context_diagram.png (PNG copy)>]
-<figures/fig_use_case_table.png, id=551, 956.57375pt x 561.09625pt>
+<figures/fig_use_case_table.png, id=553, 956.57375pt x 561.09625pt>
 File: figures/fig_use_case_table.png Graphic file (type png)
 <use figures/fig_use_case_table.png>
 Package pdftex.def Info: figures/fig_use_case_table.png  used on input line 111.
@@ -678,14 +713,14 @@ Chapter 5.
 [21
 
 ] [22]
-<figures/fig_scurve.png, id=609, 431.6125pt x 341.275pt>
+<figures/fig_scurve.png, id=611, 431.6125pt x 341.275pt>
 File: figures/fig_scurve.png Graphic file (type png)
 <use figures/fig_scurve.png>
 Package pdftex.def Info: figures/fig_scurve.png  used on input line 45.
 (pdftex.def)             Requested size: 187.89914pt x 148.56798pt.
  [23 <./figures/fig_scurve.png>]) (./sections/06_system_design.tex [24]
 Chapter 6.
-<figures/images/image118.png, id=623, 628.3475pt x 732.7375pt>
+<figures/images/image118.png, id=624, 628.3475pt x 732.7375pt>
 File: figures/images/image118.png Graphic file (type png)
 <use figures/images/image118.png>
 Package pdftex.def Info: figures/images/image118.png  used on input line 11.
@@ -693,109 +728,109 @@ Package pdftex.def Info: figures/images/image118.png  used on input line 11.
 [25
 
  <./figures/images/image118.png>]
-<figures/images/image122.png, id=632, 542.025pt x 602.25pt>
+<figures/images/image122.png, id=633, 542.025pt x 602.25pt>
 File: figures/images/image122.png Graphic file (type png)
 <use figures/images/image122.png>
 Package pdftex.def Info: figures/images/image122.png  used on input line 22.
 (pdftex.def)             Requested size: 352.31625pt x 391.47623pt.
-<figures/images/image42.png, id=633, 549.05125pt x 709.65125pt>
+<figures/images/image42.png, id=634, 549.05125pt x 709.65125pt>
 File: figures/images/image42.png Graphic file (type png)
 <use figures/images/image42.png>
 Package pdftex.def Info: figures/images/image42.png  used on input line 33.
 (pdftex.def)             Requested size: 328.82707pt x 425.01439pt.
  [26 <./figures/images/image122.png>] [27 <./figures/images/image42.png>]
-<figures/images/image124.png, id=646, 1352.05125pt x 587.19376pt>
+<figures/images/image124.png, id=647, 1352.05125pt x 587.19376pt>
 File: figures/images/image124.png Graphic file (type png)
 <use figures/images/image124.png>
 Package pdftex.def Info: figures/images/image124.png  used on input line 45.
 (pdftex.def)             Requested size: 469.75502pt x 204.01564pt.
  [28 <./figures/images/image124.png>]
-<figures/images/image15.png, id=652, 698.61pt x 291.0875pt>
+<figures/images/image15.png, id=653, 698.61pt x 291.0875pt>
 File: figures/images/image15.png Graphic file (type png)
 <use figures/images/image15.png>
 Package pdftex.def Info: figures/images/image15.png  used on input line 57.
 (pdftex.def)             Requested size: 422.77664pt x 176.15955pt.
-<figures/images/image55.png, id=653, 888.31876pt x 203.76125pt>
+<figures/images/image55.png, id=654, 888.31876pt x 203.76125pt>
 File: figures/images/image55.png Graphic file (type png)
 <use figures/images/image55.png>
 Package pdftex.def Info: figures/images/image55.png  used on input line 69.
 (pdftex.def)             Requested size: 469.75502pt x 107.75043pt.
  [29 <./figures/images/image15.png> <./figures/images/image55.png>]
-<figures/images/image127.png, id=661, 878.28125pt x 139.52126pt>
+<figures/images/image127.png, id=662, 878.28125pt x 139.52126pt>
 File: figures/images/image127.png Graphic file (type png)
 <use figures/images/image127.png>
 Package pdftex.def Info: figures/images/image127.png  used on input line 81.
 (pdftex.def)             Requested size: 469.75502pt x 74.62503pt.
-<figures/images/image75.png, id=662, 878.28125pt x 313.17pt>
+<figures/images/image75.png, id=663, 878.28125pt x 313.17pt>
 File: figures/images/image75.png Graphic file (type png)
 <use figures/images/image75.png>
 Package pdftex.def Info: figures/images/image75.png  used on input line 93.
 (pdftex.def)             Requested size: 469.75502pt x 167.50366pt.
  [30 <./figures/images/image127.png> <./figures/images/image75.png>]
-<figures/images/image89.png, id=670, 555.07375pt x 693.59125pt>
+<figures/images/image89.png, id=671, 555.07375pt x 693.59125pt>
 File: figures/images/image89.png Graphic file (type png)
 <use figures/images/image89.png>
 Package pdftex.def Info: figures/images/image89.png  used on input line 105.
 (pdftex.def)             Requested size: 291.2458pt x 363.92918pt.
  [31 <./figures/images/image89.png>]
-<figures/images/image101.png, id=676, 1161.33875pt x 1284.8pt>
+<figures/images/image101.png, id=677, 1161.33875pt x 1284.8pt>
 File: figures/images/image101.png Graphic file (type png)
 <use figures/images/image101.png>
 Package pdftex.def Info: figures/images/image101.png  used on input line 117.
 (pdftex.def)             Requested size: 469.75484pt x 519.69421pt.
  [32 <./figures/images/image101.png (PNG copy)>]
-<figures/images/image37.png, id=682, 1165.35374pt x 725.71124pt>
+<figures/images/image37.png, id=683, 1165.35374pt x 725.71124pt>
 File: figures/images/image37.png Graphic file (type png)
 <use figures/images/image37.png>
 Package pdftex.def Info: figures/images/image37.png  used on input line 130.
 (pdftex.def)             Requested size: 469.75502pt x 292.52727pt.
  [33 <./figures/images/image37.png (PNG copy)>]
-<figures/images/image9.png, id=688, 646.415pt x 768.8725pt>
+<figures/images/image9.png, id=689, 646.415pt x 768.8725pt>
 File: figures/images/image9.png Graphic file (type png)
 <use figures/images/image9.png>
 Package pdftex.def Info: figures/images/image9.png  used on input line 142.
 (pdftex.def)             Requested size: 300.64291pt x 357.5924pt.
  [34 <./figures/images/image9.png>]
-<figures/images/image76.png, id=694, 873.2625pt x 341.275pt>
+<figures/images/image76.png, id=695, 873.2625pt x 341.275pt>
 File: figures/images/image76.png Graphic file (type png)
 <use figures/images/image76.png>
 Package pdftex.def Info: figures/images/image76.png  used on input line 154.
 (pdftex.def)             Requested size: 469.75502pt x 183.58275pt.
  [35 <./figures/images/image76.png>]
-<figures/images/image47.png, id=700, 2006.49625pt x 1131.22626pt>
+<figures/images/image47.png, id=701, 2006.49625pt x 1131.22626pt>
 File: figures/images/image47.png Graphic file (type png)
 <use figures/images/image47.png>
 Package pdftex.def Info: figures/images/image47.png  used on input line 166.
 (pdftex.def)             Requested size: 469.75502pt x 264.83707pt.
-<figures/images/image111.png, id=701, 880.28876pt x 253.94875pt>
+<figures/images/image111.png, id=702, 880.28876pt x 253.94875pt>
 File: figures/images/image111.png Graphic file (type png)
 <use figures/images/image111.png>
 Package pdftex.def Info: figures/images/image111.png  used on input line 181.
 (pdftex.def)             Requested size: 469.75502pt x 135.51442pt.
  [36 <./figures/images/image47.png> <./figures/images/image111.png>]
-<figures/images/image13.png, id=710, 1425.325pt x 359.3425pt>
+<figures/images/image13.png, id=711, 1425.325pt x 359.3425pt>
 File: figures/images/image13.png Graphic file (type png)
 <use figures/images/image13.png>
 Package pdftex.def Info: figures/images/image13.png  used on input line 193.
 (pdftex.def)             Requested size: 469.75502pt x 118.42986pt.
  [37 <./figures/images/image13.png>]
-<figures/images/image100.png, id=716, 306.14375pt x 675.52374pt>
+<figures/images/image100.png, id=717, 306.14375pt x 675.52374pt>
 File: figures/images/image100.png Graphic file (type png)
 <use figures/images/image100.png>
 Package pdftex.def Info: figures/images/image100.png  used on input line 207.
 (pdftex.def)             Requested size: 168.02455pt x 370.75583pt.
-<figures/images/image85.png, id=717, 412.54124pt x 767.86874pt>
+<figures/images/image85.png, id=718, 412.54124pt x 767.86874pt>
 File: figures/images/image85.png Graphic file (type png)
 <use figures/images/image85.png>
 Package pdftex.def Info: figures/images/image85.png  used on input line 214.
 (pdftex.def)             Requested size: 199.18839pt x 370.75212pt.
  [38 <./figures/images/image100.png> <./figures/images/image85.png>]
-<figures/images/image94.png, id=723, 437.635pt x 729.72626pt>
+<figures/images/image94.png, id=724, 437.635pt x 729.72626pt>
 File: figures/images/image94.png Graphic file (type png)
 <use figures/images/image94.png>
 Package pdftex.def Info: figures/images/image94.png  used on input line 229.
 (pdftex.def)             Requested size: 222.34949pt x 370.7525pt.
-<figures/images/image35.png, id=724, 380.42125pt x 706.64pt>
+<figures/images/image35.png, id=725, 380.42125pt x 706.64pt>
 File: figures/images/image35.png Graphic file (type png)
 <use figures/images/image35.png>
 Package pdftex.def Info: figures/images/image35.png  used on input line 236.
@@ -805,20 +840,20 @@ Chapter 7.
 [41
 
 ] [42]
-<figures/images/image64.png, id=745, 549.55313pt x 133.24782pt>
+<figures/images/image64.png, id=746, 549.55313pt x 133.24782pt>
 File: figures/images/image64.png Graphic file (type png)
 <use figures/images/image64.png>
 Package pdftex.def Info: figures/images/image64.png  used on input line 85.
 (pdftex.def)             Requested size: 399.29463pt x 96.81871pt.
  [43]
-<figures/images/image25.png, id=750, 548.0475pt x 100.12407pt>
+<figures/images/image25.png, id=751, 548.0475pt x 100.12407pt>
 File: figures/images/image25.png Graphic file (type png)
 <use figures/images/image25.png>
 Package pdftex.def Info: figures/images/image25.png  used on input line 98.
 (pdftex.def)             Requested size: 399.29463pt x 72.94939pt.
  [44 <./figures/images/image64.png> <./figures/images/image25.png>]) (./sections/08_system_testing.tex [45]
 Chapter 8.
-<figures/images/image74.png, id=765, 820.06375pt x 138.5175pt>
+<figures/images/image74.png, id=766, 820.06375pt x 138.5175pt>
 File: figures/images/image74.png Graphic file (type png)
 <use figures/images/image74.png>
 Package pdftex.def Info: figures/images/image74.png  used on input line 13.
@@ -834,12 +869,12 @@ Chapter 10.
 [52
 
 ]
-<figures/images/image32.png, id=832, 356.33125pt x 272.01625pt>
+<figures/images/image32.png, id=833, 356.33125pt x 272.01625pt>
 File: figures/images/image32.png Graphic file (type png)
 <use figures/images/image32.png>
 Package pdftex.def Info: figures/images/image32.png  used on input line 33.
 (pdftex.def)             Requested size: 319.4446pt x 243.85771pt.
-<figures/images/image34.png, id=833, 644.4075pt x 317.185pt>
+<figures/images/image34.png, id=834, 644.4075pt x 317.185pt>
 File: figures/images/image34.png Graphic file (type png)
 <use figures/images/image34.png>
 Package pdftex.def Info: figures/images/image34.png  used on input line 40.
@@ -897,7 +932,7 @@ Overfull \hbox (17.51506pt too wide) in paragraph at lines 7--8
 
  (./sections/A_appendix_u.tex
 Appendix A.
-<figures/images/image63.png, id=877, 597.73312pt x 775.39688pt>
+<figures/images/image63.png, id=878, 597.73312pt x 775.39688pt>
 File: figures/images/image63.png Graphic file (type png)
 <use figures/images/image63.png>
 Package pdftex.def Info: figures/images/image63.png  used on input line 5.
@@ -906,7 +941,7 @@ Package pdftex.def Info: figures/images/image63.png  used on input line 5.
 
 
  <./figures/images/image63.png>]
-<figures/images/image72.png, id=883, 599.99156pt x 775.39688pt>
+<figures/images/image72.png, id=884, 599.99156pt x 775.39688pt>
 File: figures/images/image72.png Graphic file (type png)
 <use figures/images/image72.png>
 Package pdftex.def Info: figures/images/image72.png  used on input line 9.
@@ -914,7 +949,7 @@ Package pdftex.def Info: figures/images/image72.png  used on input line 9.
  [60
 
  <./figures/images/image72.png>]
-<figures/images/image38.png, id=890, 600.74437pt x 777.65532pt>
+<figures/images/image38.png, id=891, 600.74437pt x 777.65532pt>
 File: figures/images/image38.png Graphic file (type png)
 <use figures/images/image38.png>
 Package pdftex.def Info: figures/images/image38.png  used on input line 13.
@@ -922,7 +957,7 @@ Package pdftex.def Info: figures/images/image38.png  used on input line 13.
  [61
 
  <./figures/images/image38.png>]
-<figures/images/image90.png, id=896, 600.74437pt x 774.64406pt>
+<figures/images/image90.png, id=897, 600.74437pt x 774.64406pt>
 File: figures/images/image90.png Graphic file (type png)
 <use figures/images/image90.png>
 Package pdftex.def Info: figures/images/image90.png  used on input line 17.
@@ -930,7 +965,7 @@ Package pdftex.def Info: figures/images/image90.png  used on input line 17.
  [62
 
  <./figures/images/image90.png>]
-<figures/images/image91.png, id=902, 599.23875pt x 775.39688pt>
+<figures/images/image91.png, id=903, 599.23875pt x 775.39688pt>
 File: figures/images/image91.png Graphic file (type png)
 <use figures/images/image91.png>
 Package pdftex.def Info: figures/images/image91.png  used on input line 21.
@@ -938,7 +973,7 @@ Package pdftex.def Info: figures/images/image91.png  used on input line 21.
  [63
 
  <./figures/images/image91.png>]
-<figures/images/image142.png, id=908, 598.48593pt x 778.40813pt>
+<figures/images/image142.png, id=909, 598.48593pt x 778.40813pt>
 File: figures/images/image142.png Graphic file (type png)
 <use figures/images/image142.png>
 Package pdftex.def Info: figures/images/image142.png  used on input line 25.
@@ -946,7 +981,7 @@ Package pdftex.def Info: figures/images/image142.png  used on input line 25.
  [64
 
  <./figures/images/image142.png>]
-<figures/images/image29.png, id=914, 597.73312pt x 755.82375pt>
+<figures/images/image29.png, id=915, 597.73312pt x 755.82375pt>
 File: figures/images/image29.png Graphic file (type png)
 <use figures/images/image29.png>
 Package pdftex.def Info: figures/images/image29.png  used on input line 29.
@@ -954,7 +989,7 @@ Package pdftex.def Info: figures/images/image29.png  used on input line 29.
  [65
 
  <./figures/images/image29.png>]
-<figures/images/image125.png, id=920, 598.48593pt x 775.39688pt>
+<figures/images/image125.png, id=921, 598.48593pt x 775.39688pt>
 File: figures/images/image125.png Graphic file (type png)
 <use figures/images/image125.png>
 Package pdftex.def Info: figures/images/image125.png  used on input line 33.
@@ -962,7 +997,7 @@ Package pdftex.def Info: figures/images/image125.png  used on input line 33.
  [66
 
  <./figures/images/image125.png>]
-<figures/images/image4.png, id=927, 599.23875pt x 774.64406pt>
+<figures/images/image4.png, id=928, 599.23875pt x 774.64406pt>
 File: figures/images/image4.png Graphic file (type png)
 <use figures/images/image4.png>
 Package pdftex.def Info: figures/images/image4.png  used on input line 37.
@@ -970,7 +1005,7 @@ Package pdftex.def Info: figures/images/image4.png  used on input line 37.
  [67
 
  <./figures/images/image4.png>]
-<figures/images/image129.png, id=933, 599.99156pt x 776.9025pt>
+<figures/images/image129.png, id=934, 599.99156pt x 776.9025pt>
 File: figures/images/image129.png Graphic file (type png)
 <use figures/images/image129.png>
 Package pdftex.def Info: figures/images/image129.png  used on input line 41.
@@ -978,7 +1013,7 @@ Package pdftex.def Info: figures/images/image129.png  used on input line 41.
  [68
 
  <./figures/images/image129.png>]
-<figures/images/image112.png, id=939, 597.73312pt x 776.14969pt>
+<figures/images/image112.png, id=940, 597.73312pt x 776.14969pt>
 File: figures/images/image112.png Graphic file (type png)
 <use figures/images/image112.png>
 Package pdftex.def Info: figures/images/image112.png  used on input line 45.
@@ -986,7 +1021,7 @@ Package pdftex.def Info: figures/images/image112.png  used on input line 45.
  [69
 
  <./figures/images/image112.png>]
-<figures/images/image17.png, id=945, 594.72188pt x 776.9025pt>
+<figures/images/image17.png, id=946, 594.72188pt x 776.9025pt>
 File: figures/images/image17.png Graphic file (type png)
 <use figures/images/image17.png>
 Package pdftex.def Info: figures/images/image17.png  used on input line 49.
@@ -994,7 +1029,7 @@ Package pdftex.def Info: figures/images/image17.png  used on input line 49.
  [70
 
  <./figures/images/image17.png>]
-<figures/images/image43.png, id=951, 599.23875pt x 776.14969pt>
+<figures/images/image43.png, id=952, 599.23875pt x 776.14969pt>
 File: figures/images/image43.png Graphic file (type png)
 <use figures/images/image43.png>
 Package pdftex.def Info: figures/images/image43.png  used on input line 53.
@@ -1002,7 +1037,7 @@ Package pdftex.def Info: figures/images/image43.png  used on input line 53.
  [71
 
  <./figures/images/image43.png>]
-<figures/images/image123.png, id=957, 600.74437pt x 776.14969pt>
+<figures/images/image123.png, id=958, 600.74437pt x 776.14969pt>
 File: figures/images/image123.png Graphic file (type png)
 <use figures/images/image123.png>
 Package pdftex.def Info: figures/images/image123.png  used on input line 57.
@@ -1010,7 +1045,7 @@ Package pdftex.def Info: figures/images/image123.png  used on input line 57.
  [72
 
  <./figures/images/image123.png>]
-<figures/images/image77.png, id=964, 598.48593pt x 776.14969pt>
+<figures/images/image77.png, id=965, 598.48593pt x 776.14969pt>
 File: figures/images/image77.png Graphic file (type png)
 <use figures/images/image77.png>
 Package pdftex.def Info: figures/images/image77.png  used on input line 61.
@@ -1018,7 +1053,7 @@ Package pdftex.def Info: figures/images/image77.png  used on input line 61.
  [73
 
  <./figures/images/image77.png>]
-<figures/images/image110.png, id=970, 596.2275pt x 776.14969pt>
+<figures/images/image110.png, id=971, 596.2275pt x 776.14969pt>
 File: figures/images/image110.png Graphic file (type png)
 <use figures/images/image110.png>
 Package pdftex.def Info: figures/images/image110.png  used on input line 65.
@@ -1026,7 +1061,7 @@ Package pdftex.def Info: figures/images/image110.png  used on input line 65.
  [74
 
  <./figures/images/image110.png>]
-<figures/images/image54.png, id=976, 599.99156pt x 776.14969pt>
+<figures/images/image54.png, id=977, 599.99156pt x 776.14969pt>
 File: figures/images/image54.png Graphic file (type png)
 <use figures/images/image54.png>
 Package pdftex.def Info: figures/images/image54.png  used on input line 69.
@@ -1035,7 +1070,7 @@ Package pdftex.def Info: figures/images/image54.png  used on input line 69.
 
  <./figures/images/image54.png>]) (./sections/B_appendix_r.tex
 Appendix B.
-<figures/images/image66.png, id=983, 445.665pt x 587.19376pt>
+<figures/images/image66.png, id=984, 445.665pt x 587.19376pt>
 File: figures/images/image66.png Graphic file (type png)
 <use figures/images/image66.png>
 Package pdftex.def Info: figures/images/image66.png  used on input line 5.
@@ -1044,7 +1079,7 @@ Package pdftex.def Info: figures/images/image66.png  used on input line 5.
 
 
  <./figures/images/image66.png>]
-<figures/images/image116.png, id=989, 441.90094pt x 572.89032pt>
+<figures/images/image116.png, id=990, 441.90094pt x 572.89032pt>
 File: figures/images/image116.png Graphic file (type png)
 <use figures/images/image116.png>
 Package pdftex.def Info: figures/images/image116.png  used on input line 9.
@@ -1052,7 +1087,7 @@ Package pdftex.def Info: figures/images/image116.png  used on input line 9.
  [77
 
  <./figures/images/image116.png>]
-<figures/images/image2.png, id=995, 431.36156pt x 554.82281pt>
+<figures/images/image2.png, id=996, 431.36156pt x 554.82281pt>
 File: figures/images/image2.png Graphic file (type png)
 <use figures/images/image2.png>
 Package pdftex.def Info: figures/images/image2.png  used on input line 13.
@@ -1060,7 +1095,7 @@ Package pdftex.def Info: figures/images/image2.png  used on input line 13.
  [78
 
  <./figures/images/image2.png>]
-<figures/images/image78.png, id=1002, 441.90094pt x 569.12625pt>
+<figures/images/image78.png, id=1003, 441.90094pt x 569.12625pt>
 File: figures/images/image78.png Graphic file (type png)
 <use figures/images/image78.png>
 Package pdftex.def Info: figures/images/image78.png  used on input line 17.
@@ -1068,7 +1103,7 @@ Package pdftex.def Info: figures/images/image78.png  used on input line 17.
  [79
 
  <./figures/images/image78.png>]
-<figures/images/image41.png, id=1008, 447.92343pt x 567.62062pt>
+<figures/images/image41.png, id=1009, 447.92343pt x 567.62062pt>
 File: figures/images/image41.png Graphic file (type png)
 <use figures/images/image41.png>
 Package pdftex.def Info: figures/images/image41.png  used on input line 21.
@@ -1076,7 +1111,7 @@ Package pdftex.def Info: figures/images/image41.png  used on input line 21.
  [80
 
  <./figures/images/image41.png>]
-<figures/images/image61.png, id=1014, 440.39531pt x 571.38469pt>
+<figures/images/image61.png, id=1015, 440.39531pt x 571.38469pt>
 File: figures/images/image61.png Graphic file (type png)
 <use figures/images/image61.png>
 Package pdftex.def Info: figures/images/image61.png  used on input line 25.
@@ -1084,7 +1119,7 @@ Package pdftex.def Info: figures/images/image61.png  used on input line 25.
  [81
 
  <./figures/images/image61.png>]
-<figures/images/image73.png, id=1020, 449.42906pt x 573.64313pt>
+<figures/images/image73.png, id=1021, 449.42906pt x 573.64313pt>
 File: figures/images/image73.png Graphic file (type png)
 <use figures/images/image73.png>
 Package pdftex.def Info: figures/images/image73.png  used on input line 29.
@@ -1092,7 +1127,7 @@ Package pdftex.def Info: figures/images/image73.png  used on input line 29.
  [82
 
  <./figures/images/image73.png>]
-<figures/images/image26.png, id=1026, 442.65375pt x 569.12625pt>
+<figures/images/image26.png, id=1027, 442.65375pt x 569.12625pt>
 File: figures/images/image26.png Graphic file (type png)
 <use figures/images/image26.png>
 Package pdftex.def Info: figures/images/image26.png  used on input line 33.
@@ -1100,7 +1135,7 @@ Package pdftex.def Info: figures/images/image26.png  used on input line 33.
  [83
 
  <./figures/images/image26.png>]
-<figures/images/image113.png, id=1032, 438.13687pt x 572.1375pt>
+<figures/images/image113.png, id=1033, 438.13687pt x 572.1375pt>
 File: figures/images/image113.png Graphic file (type png)
 <use figures/images/image113.png>
 Package pdftex.def Info: figures/images/image113.png  used on input line 37.
@@ -1108,7 +1143,7 @@ Package pdftex.def Info: figures/images/image113.png  used on input line 37.
  [84
 
  <./figures/images/image113.png>]
-<figures/images/image51.png, id=1039, 444.15938pt x 574.39594pt>
+<figures/images/image51.png, id=1040, 444.15938pt x 574.39594pt>
 File: figures/images/image51.png Graphic file (type png)
 <use figures/images/image51.png>
 Package pdftex.def Info: figures/images/image51.png  used on input line 41.
@@ -1116,7 +1151,7 @@ Package pdftex.def Info: figures/images/image51.png  used on input line 41.
  [85
 
  <./figures/images/image51.png>]
-<figures/images/image96.png, id=1045, 441.90094pt x 566.86781pt>
+<figures/images/image96.png, id=1046, 441.90094pt x 566.86781pt>
 File: figures/images/image96.png Graphic file (type png)
 <use figures/images/image96.png>
 Package pdftex.def Info: figures/images/image96.png  used on input line 45.
@@ -1124,7 +1159,7 @@ Package pdftex.def Info: figures/images/image96.png  used on input line 45.
  [86
 
  <./figures/images/image96.png>]
-<figures/images/image36.png, id=1051, 437.38406pt x 570.63188pt>
+<figures/images/image36.png, id=1052, 437.38406pt x 570.63188pt>
 File: figures/images/image36.png Graphic file (type png)
 <use figures/images/image36.png>
 Package pdftex.def Info: figures/images/image36.png  used on input line 49.
@@ -1132,7 +1167,7 @@ Package pdftex.def Info: figures/images/image36.png  used on input line 49.
  [87
 
  <./figures/images/image36.png>]
-<figures/images/image115.png, id=1057, 444.91219pt x 569.12625pt>
+<figures/images/image115.png, id=1058, 444.91219pt x 569.12625pt>
 File: figures/images/image115.png Graphic file (type png)
 <use figures/images/image115.png>
 Package pdftex.def Info: figures/images/image115.png  used on input line 53.
@@ -1140,7 +1175,7 @@ Package pdftex.def Info: figures/images/image115.png  used on input line 53.
  [88
 
  <./figures/images/image115.png>]
-<figures/images/image106.png, id=1063, 447.17062pt x 579.66562pt>
+<figures/images/image106.png, id=1064, 447.17062pt x 579.66562pt>
 File: figures/images/image106.png Graphic file (type png)
 <use figures/images/image106.png>
 Package pdftex.def Info: figures/images/image106.png  used on input line 57.
@@ -1148,7 +1183,7 @@ Package pdftex.def Info: figures/images/image106.png  used on input line 57.
  [89
 
  <./figures/images/image106.png>]
-<figures/images/image128.png, id=1069, 442.65375pt x 574.39594pt>
+<figures/images/image128.png, id=1070, 442.65375pt x 574.39594pt>
 File: figures/images/image128.png Graphic file (type png)
 <use figures/images/image128.png>
 Package pdftex.def Info: figures/images/image128.png  used on input line 61.
@@ -1156,7 +1191,7 @@ Package pdftex.def Info: figures/images/image128.png  used on input line 61.
  [90
 
  <./figures/images/image128.png>]
-<figures/images/image80.png, id=1076, 441.90094pt x 575.14874pt>
+<figures/images/image80.png, id=1077, 441.90094pt x 575.14874pt>
 File: figures/images/image80.png Graphic file (type png)
 <use figures/images/image80.png>
 Package pdftex.def Info: figures/images/image80.png  used on input line 65.
@@ -1164,7 +1199,7 @@ Package pdftex.def Info: figures/images/image80.png  used on input line 65.
  [91
 
  <./figures/images/image80.png>]
-<figures/images/image69.png, id=1082, 447.92343pt x 569.87906pt>
+<figures/images/image69.png, id=1083, 447.92343pt x 569.87906pt>
 File: figures/images/image69.png Graphic file (type png)
 <use figures/images/image69.png>
 Package pdftex.def Info: figures/images/image69.png  used on input line 69.
@@ -1172,7 +1207,7 @@ Package pdftex.def Info: figures/images/image69.png  used on input line 69.
  [92
 
  <./figures/images/image69.png>]
-<figures/images/image98.png, id=1088, 443.40656pt x 560.8453pt>
+<figures/images/image98.png, id=1089, 443.40656pt x 560.8453pt>
 File: figures/images/image98.png Graphic file (type png)
 <use figures/images/image98.png>
 Package pdftex.def Info: figures/images/image98.png  used on input line 73.
@@ -1180,7 +1215,7 @@ Package pdftex.def Info: figures/images/image98.png  used on input line 73.
  [93
 
  <./figures/images/image98.png>]
-<figures/images/image18.png, id=1094, 440.39531pt x 569.12625pt>
+<figures/images/image18.png, id=1095, 440.39531pt x 569.12625pt>
 File: figures/images/image18.png Graphic file (type png)
 <use figures/images/image18.png>
 Package pdftex.def Info: figures/images/image18.png  used on input line 77.
@@ -1188,7 +1223,7 @@ Package pdftex.def Info: figures/images/image18.png  used on input line 77.
  [94
 
  <./figures/images/image18.png>]
-<figures/images/image46.png, id=1100, 440.39531pt x 567.62062pt>
+<figures/images/image46.png, id=1101, 440.39531pt x 567.62062pt>
 File: figures/images/image46.png Graphic file (type png)
 <use figures/images/image46.png>
 Package pdftex.def Info: figures/images/image46.png  used on input line 82.
@@ -1197,17 +1232,17 @@ Package pdftex.def Info: figures/images/image46.png  used on input line 82.
 
  <./figures/images/image46.png>]) (./sections/C_appendix_t.tex
 Appendix C.
-<figures/images/image58.png, id=1106, 790.955pt x 311.1625pt>
+<figures/images/image58.png, id=1107, 790.955pt x 311.1625pt>
 File: figures/images/image58.png Graphic file (type png)
 <use figures/images/image58.png>
 Package pdftex.def Info: figures/images/image58.png  used on input line 7.
 (pdftex.def)             Requested size: 525.7733pt x 206.83975pt.
-<figures/images/image107.png, id=1107, 781.92125pt x 382.42876pt>
+<figures/images/image107.png, id=1108, 781.92125pt x 382.42876pt>
 File: figures/images/image107.png Graphic file (type png)
 <use figures/images/image107.png>
 Package pdftex.def Info: figures/images/image107.png  used on input line 9.
 (pdftex.def)             Requested size: 525.7935pt x 257.15959pt.
-<figures/images/image44.png, id=1108, 781.92125pt x 217.81375pt>
+<figures/images/image44.png, id=1109, 781.92125pt x 217.81375pt>
 File: figures/images/image44.png Graphic file (type png)
 <use figures/images/image44.png>
 Package pdftex.def Info: figures/images/image44.png  used on input line 11.
@@ -1216,17 +1251,17 @@ Package pdftex.def Info: figures/images/image44.png  used on input line 11.
 
 
  <./figures/images/image58.png (PNG copy)> <./figures/images/image107.png (PNG copy)>] [97 <./figures/images/image44.png (PNG copy)>]
-<figures/images/image119.png, id=1119, 769.87625pt x 353.32pt>
+<figures/images/image119.png, id=1120, 769.87625pt x 353.32pt>
 File: figures/images/image119.png Graphic file (type png)
 <use figures/images/image119.png>
 Package pdftex.def Info: figures/images/image119.png  used on input line 16.
 (pdftex.def)             Requested size: 542.058pt x 248.76715pt.
-<figures/images/image6.png, id=1120, 768.8725pt x 216.81pt>
+<figures/images/image6.png, id=1121, 768.8725pt x 216.81pt>
 File: figures/images/image6.png Graphic file (type png)
 <use figures/images/image6.png>
 Package pdftex.def Info: figures/images/image6.png  used on input line 18.
 (pdftex.def)             Requested size: 542.05519pt x 152.85106pt.
-<figures/images/image82.png, id=1121, 779.91376pt x 300.12125pt>
+<figures/images/image82.png, id=1122, 779.91376pt x 300.12125pt>
 File: figures/images/image82.png Graphic file (type png)
 <use figures/images/image82.png>
 Package pdftex.def Info: figures/images/image82.png  used on input line 20.
@@ -1234,17 +1269,17 @@ Package pdftex.def Info: figures/images/image82.png  used on input line 20.
  [98
 
  <./figures/images/image119.png (PNG copy)> <./figures/images/image6.png (PNG copy)> <./figures/images/image82.png (PNG copy)>]
-<figures/images/image11.png, id=1126, 773.89125pt x 296.10625pt>
+<figures/images/image11.png, id=1127, 773.89125pt x 296.10625pt>
 File: figures/images/image11.png Graphic file (type png)
 <use figures/images/image11.png>
 Package pdftex.def Info: figures/images/image11.png  used on input line 24.
 (pdftex.def)             Requested size: 542.0272pt x 207.39043pt.
-<figures/images/image67.png, id=1127, 783.92876pt x 306.14375pt>
+<figures/images/image67.png, id=1128, 783.92876pt x 306.14375pt>
 File: figures/images/image67.png Graphic file (type png)
 <use figures/images/image67.png>
 Package pdftex.def Info: figures/images/image67.png  used on input line 26.
 (pdftex.def)             Requested size: 542.05977pt x 211.68785pt.
-<figures/images/image23.png, id=1128, 776.9025pt x 275.0275pt>
+<figures/images/image23.png, id=1129, 776.9025pt x 275.0275pt>
 File: figures/images/image23.png Graphic file (type png)
 <use figures/images/image23.png>
 Package pdftex.def Info: figures/images/image23.png  used on input line 28.
@@ -1252,12 +1287,12 @@ Package pdftex.def Info: figures/images/image23.png  used on input line 28.
  [99
 
  <./figures/images/image11.png (PNG copy)> <./figures/images/image67.png (PNG copy)> <./figures/images/image23.png (PNG copy)>]
-<figures/images/image39.png, id=1133, 771.88374pt x 410.53375pt>
+<figures/images/image39.png, id=1134, 771.88374pt x 410.53375pt>
 File: figures/images/image39.png Graphic file (type png)
 <use figures/images/image39.png>
 Package pdftex.def Info: figures/images/image39.png  used on input line 33.
 (pdftex.def)             Requested size: 542.02274pt x 288.27997pt.
-<figures/images/image132.png, id=1134, 769.87625pt x 397.485pt>
+<figures/images/image132.png, id=1135, 769.87625pt x 397.485pt>
 File: figures/images/image132.png Graphic file (type png)
 <use figures/images/image132.png>
 Package pdftex.def Info: figures/images/image132.png  used on input line 35.
@@ -1265,12 +1300,12 @@ Package pdftex.def Info: figures/images/image132.png  used on input line 35.
  [100
 
  <./figures/images/image39.png (PNG copy)> <./figures/images/image132.png (PNG copy)>]
-<figures/images/image105.png, id=1139, 770.88pt x 394.47375pt>
+<figures/images/image105.png, id=1140, 770.88pt x 394.47375pt>
 File: figures/images/image105.png Graphic file (type png)
 <use figures/images/image105.png>
 Package pdftex.def Info: figures/images/image105.png  used on input line 39.
 (pdftex.def)             Requested size: 542.02368pt x 277.36366pt.
-<figures/images/image136.png, id=1140, 765.86125pt x 397.485pt>
+<figures/images/image136.png, id=1141, 765.86125pt x 397.485pt>
 File: figures/images/image136.png Graphic file (type png)
 <use figures/images/image136.png>
 Package pdftex.def Info: figures/images/image136.png  used on input line 41.
@@ -1278,12 +1313,12 @@ Package pdftex.def Info: figures/images/image136.png  used on input line 41.
  [101
 
  <./figures/images/image105.png (PNG copy)> <./figures/images/image136.png (PNG copy)>]
-<figures/images/image8.png, id=1145, 760.8425pt x 397.485pt>
+<figures/images/image8.png, id=1146, 760.8425pt x 397.485pt>
 File: figures/images/image8.png Graphic file (type png)
 <use figures/images/image8.png>
 Package pdftex.def Info: figures/images/image8.png  used on input line 45.
 (pdftex.def)             Requested size: 542.03625pt x 283.1746pt.
-<figures/images/image109.png, id=1146, 766.865pt x 396.48125pt>
+<figures/images/image109.png, id=1147, 766.865pt x 396.48125pt>
 File: figures/images/image109.png Graphic file (type png)
 <use figures/images/image109.png>
 Package pdftex.def Info: figures/images/image109.png  used on input line 47.
@@ -1291,12 +1326,12 @@ Package pdftex.def Info: figures/images/image109.png  used on input line 47.
  [102
 
  <./figures/images/image8.png (PNG copy)> <./figures/images/image109.png (PNG copy)>]
-<figures/images/image19.png, id=1152, 774.895pt x 412.54124pt>
+<figures/images/image19.png, id=1153, 774.895pt x 412.54124pt>
 File: figures/images/image19.png Graphic file (type png)
 <use figures/images/image19.png>
 Package pdftex.def Info: figures/images/image19.png  used on input line 51.
 (pdftex.def)             Requested size: 542.03262pt x 288.56917pt.
-<figures/images/image141.png, id=1153, 768.8725pt x 398.48875pt>
+<figures/images/image141.png, id=1154, 768.8725pt x 398.48875pt>
 File: figures/images/image141.png Graphic file (type png)
 <use figures/images/image141.png>
 Package pdftex.def Info: figures/images/image141.png  used on input line 53.
@@ -1304,12 +1339,12 @@ Package pdftex.def Info: figures/images/image141.png  used on input line 53.
  [103
 
  <./figures/images/image19.png (PNG copy)> <./figures/images/image141.png (PNG copy)>]
-<figures/images/image20.png, id=1158, 767.86874pt x 383.4325pt>
+<figures/images/image20.png, id=1159, 767.86874pt x 383.4325pt>
 File: figures/images/image20.png Graphic file (type png)
 <use figures/images/image20.png>
 Package pdftex.def Info: figures/images/image20.png  used on input line 57.
 (pdftex.def)             Requested size: 542.06226pt x 270.67683pt.
-<figures/images/image130.png, id=1159, 758.835pt x 389.455pt>
+<figures/images/image130.png, id=1160, 758.835pt x 389.455pt>
 File: figures/images/image130.png Graphic file (type png)
 <use figures/images/image130.png>
 Package pdftex.def Info: figures/images/image130.png  used on input line 59.
@@ -1317,12 +1352,12 @@ Package pdftex.def Info: figures/images/image130.png  used on input line 59.
  [104
 
  <./figures/images/image20.png (PNG copy)> <./figures/images/image130.png (PNG copy)>]
-<figures/images/image48.png, id=1164, 763.85374pt x 392.46625pt>
+<figures/images/image48.png, id=1165, 763.85374pt x 392.46625pt>
 File: figures/images/image48.png Graphic file (type png)
 <use figures/images/image48.png>
 Package pdftex.def Info: figures/images/image48.png  used on input line 63.
 (pdftex.def)             Requested size: 542.04855pt x 278.50325pt.
-<figures/images/image95.png, id=1165, 760.8425pt x 388.45125pt>
+<figures/images/image95.png, id=1166, 760.8425pt x 388.45125pt>
 File: figures/images/image95.png Graphic file (type png)
 <use figures/images/image95.png>
 Package pdftex.def Info: figures/images/image95.png  used on input line 65.
@@ -1330,12 +1365,12 @@ Package pdftex.def Info: figures/images/image95.png  used on input line 65.
  [105
 
  <./figures/images/image48.png (PNG copy)> <./figures/images/image95.png (PNG copy)>]
-<figures/images/image88.png, id=1170, 759.83875pt x 394.47375pt>
+<figures/images/image88.png, id=1171, 759.83875pt x 394.47375pt>
 File: figures/images/image88.png Graphic file (type png)
 <use figures/images/image88.png>
 Package pdftex.def Info: figures/images/image88.png  used on input line 69.
 (pdftex.def)             Requested size: 542.04001pt x 281.40253pt.
-<figures/images/image84.png, id=1171, 765.86125pt x 408.52625pt>
+<figures/images/image84.png, id=1172, 765.86125pt x 408.52625pt>
 File: figures/images/image84.png Graphic file (type png)
 <use figures/images/image84.png>
 Package pdftex.def Info: figures/images/image84.png  used on input line 71.
@@ -1343,12 +1378,12 @@ Package pdftex.def Info: figures/images/image84.png  used on input line 71.
  [106
 
  <./figures/images/image88.png (PNG copy)> <./figures/images/image84.png (PNG copy)>]
-<figures/images/image71.png, id=1176, 764.8575pt x 398.48875pt>
+<figures/images/image71.png, id=1177, 764.8575pt x 398.48875pt>
 File: figures/images/image71.png Graphic file (type png)
 <use figures/images/image71.png>
 Package pdftex.def Info: figures/images/image71.png  used on input line 75.
 (pdftex.def)             Requested size: 542.04893pt x 282.40607pt.
-<figures/images/image52.png, id=1177, 767.86874pt x 402.50375pt>
+<figures/images/image52.png, id=1178, 767.86874pt x 402.50375pt>
 File: figures/images/image52.png Graphic file (type png)
 <use figures/images/image52.png>
 Package pdftex.def Info: figures/images/image52.png  used on input line 77.
@@ -1356,12 +1391,12 @@ Package pdftex.def Info: figures/images/image52.png  used on input line 77.
  [107
 
  <./figures/images/image71.png (PNG copy)> <./figures/images/image52.png (PNG copy)>]
-<figures/images/image99.png, id=1182, 766.865pt x 391.4625pt>
+<figures/images/image99.png, id=1183, 766.865pt x 391.4625pt>
 File: figures/images/image99.png Graphic file (type png)
 <use figures/images/image99.png>
 Package pdftex.def Info: figures/images/image99.png  used on input line 81.
 (pdftex.def)             Requested size: 542.05579pt x 276.70386pt.
-<figures/images/image45.png, id=1183, 757.83125pt x 395.4775pt>
+<figures/images/image45.png, id=1184, 757.83125pt x 395.4775pt>
 File: figures/images/image45.png Graphic file (type png)
 <use figures/images/image45.png>
 Package pdftex.def Info: figures/images/image45.png  used on input line 83.
@@ -1369,12 +1404,12 @@ Package pdftex.def Info: figures/images/image45.png  used on input line 83.
  [108
 
  <./figures/images/image99.png (PNG copy)> <./figures/images/image45.png (PNG copy)>]
-<figures/images/image50.png, id=1190, 762.85pt x 392.46625pt>
+<figures/images/image50.png, id=1191, 762.85pt x 392.46625pt>
 File: figures/images/image50.png Graphic file (type png)
 <use figures/images/image50.png>
 Package pdftex.def Info: figures/images/image50.png  used on input line 87.
 (pdftex.def)             Requested size: 542.04634pt x 278.86856pt.
-<figures/images/image22.png, id=1191, 758.835pt x 401.5pt>
+<figures/images/image22.png, id=1192, 758.835pt x 401.5pt>
 File: figures/images/image22.png Graphic file (type png)
 <use figures/images/image22.png>
 Package pdftex.def Info: figures/images/image22.png  used on input line 89.
@@ -1382,12 +1417,12 @@ Package pdftex.def Info: figures/images/image22.png  used on input line 89.
  [109
 
  <./figures/images/image50.png (PNG copy)> <./figures/images/image22.png (PNG copy)>]
-<figures/images/image104.png, id=1196, 765.86125pt x 397.485pt>
+<figures/images/image104.png, id=1197, 765.86125pt x 397.485pt>
 File: figures/images/image104.png Graphic file (type png)
 <use figures/images/image104.png>
 Package pdftex.def Info: figures/images/image104.png  used on input line 93.
 (pdftex.def)             Requested size: 542.04744pt x 281.32474pt.
-<figures/images/image102.png, id=1197, 759.83875pt x 388.45125pt>
+<figures/images/image102.png, id=1198, 759.83875pt x 388.45125pt>
 File: figures/images/image102.png Graphic file (type png)
 <use figures/images/image102.png>
 Package pdftex.def Info: figures/images/image102.png  used on input line 95.
@@ -1395,12 +1430,12 @@ Package pdftex.def Info: figures/images/image102.png  used on input line 95.
  [110
 
  <./figures/images/image104.png (PNG copy)> <./figures/images/image102.png (PNG copy)>]
-<figures/images/image62.png, id=1202, 763.85374pt x 391.4625pt>
+<figures/images/image62.png, id=1203, 763.85374pt x 391.4625pt>
 File: figures/images/image62.png Graphic file (type png)
 <use figures/images/image62.png>
 Package pdftex.def Info: figures/images/image62.png  used on input line 99.
 (pdftex.def)             Requested size: 542.04855pt x 277.79099pt.
-<figures/images/image134.png, id=1203, 756.8275pt x 392.46625pt>
+<figures/images/image134.png, id=1204, 756.8275pt x 392.46625pt>
 File: figures/images/image134.png Graphic file (type png)
 <use figures/images/image134.png>
 Package pdftex.def Info: figures/images/image134.png  used on input line 101.
@@ -1408,12 +1443,12 @@ Package pdftex.def Info: figures/images/image134.png  used on input line 101.
  [111
 
  <./figures/images/image62.png (PNG copy)> <./figures/images/image134.png (PNG copy)>]
-<figures/images/image59.png, id=1208, 757.83125pt x 388.45125pt>
+<figures/images/image59.png, id=1209, 757.83125pt x 388.45125pt>
 File: figures/images/image59.png Graphic file (type png)
 <use figures/images/image59.png>
 Package pdftex.def Info: figures/images/image59.png  used on input line 105.
 (pdftex.def)             Requested size: 542.03026pt x 277.83536pt.
-<figures/images/image83.png, id=1209, 762.85pt x 404.51125pt>
+<figures/images/image83.png, id=1210, 762.85pt x 404.51125pt>
 File: figures/images/image83.png Graphic file (type png)
 <use figures/images/image83.png>
 Package pdftex.def Info: figures/images/image83.png  used on input line 107.
@@ -1421,12 +1456,12 @@ Package pdftex.def Info: figures/images/image83.png  used on input line 107.
  [112
 
  <./figures/images/image59.png (PNG copy)> <./figures/images/image83.png (PNG copy)>]
-<figures/images/image86.png, id=1214, 752.8125pt x 385.44pt>
+<figures/images/image86.png, id=1215, 752.8125pt x 385.44pt>
 File: figures/images/image86.png Graphic file (type png)
 <use figures/images/image86.png>
 Package pdftex.def Info: figures/images/image86.png  used on input line 111.
 (pdftex.def)             Requested size: 542.05904pt x 277.53423pt.
-<figures/images/image87.png, id=1215, 766.865pt x 390.45876pt>
+<figures/images/image87.png, id=1216, 766.865pt x 390.45876pt>
 File: figures/images/image87.png Graphic file (type png)
 <use figures/images/image87.png>
 Package pdftex.def Info: figures/images/image87.png  used on input line 113.
@@ -1434,12 +1469,12 @@ Package pdftex.def Info: figures/images/image87.png  used on input line 113.
  [113
 
  <./figures/images/image86.png (PNG copy)> <./figures/images/image87.png (PNG copy)>]
-<figures/images/image120.png, id=1220, 757.83125pt x 388.45125pt>
+<figures/images/image120.png, id=1221, 757.83125pt x 388.45125pt>
 File: figures/images/image120.png Graphic file (type png)
 <use figures/images/image120.png>
 Package pdftex.def Info: figures/images/image120.png  used on input line 117.
 (pdftex.def)             Requested size: 542.03026pt x 277.83536pt.
-<figures/images/image117.png, id=1221, 757.83125pt x 390.45876pt>
+<figures/images/image117.png, id=1222, 757.83125pt x 390.45876pt>
 File: figures/images/image117.png Graphic file (type png)
 <use figures/images/image117.png>
 Package pdftex.def Info: figures/images/image117.png  used on input line 119.
@@ -1447,12 +1482,12 @@ Package pdftex.def Info: figures/images/image117.png  used on input line 119.
  [114
 
  <./figures/images/image120.png (PNG copy)> <./figures/images/image117.png (PNG copy)>]
-<figures/images/image30.png, id=1227, 762.85pt x 395.4775pt>
+<figures/images/image30.png, id=1228, 762.85pt x 395.4775pt>
 File: figures/images/image30.png Graphic file (type png)
 <use figures/images/image30.png>
 Package pdftex.def Info: figures/images/image30.png  used on input line 123.
 (pdftex.def)             Requested size: 542.04634pt x 281.00822pt.
-<figures/images/image3.png, id=1228, 756.8275pt x 396.48125pt>
+<figures/images/image3.png, id=1229, 756.8275pt x 396.48125pt>
 File: figures/images/image3.png Graphic file (type png)
 <use figures/images/image3.png>
 Package pdftex.def Info: figures/images/image3.png  used on input line 125.
@@ -1460,12 +1495,12 @@ Package pdftex.def Info: figures/images/image3.png  used on input line 125.
  [115
 
  <./figures/images/image30.png (PNG copy)> <./figures/images/image3.png (PNG copy)>]
-<figures/images/image7.png, id=1233, 774.895pt x 390.45876pt>
+<figures/images/image7.png, id=1234, 774.895pt x 390.45876pt>
 File: figures/images/image7.png Graphic file (type png)
 <use figures/images/image7.png>
 Package pdftex.def Info: figures/images/image7.png  used on input line 134.
 (pdftex.def)             Requested size: 542.03262pt x 273.12265pt.
-<figures/images/image93.png, id=1234, 769.87625pt x 392.46625pt>
+<figures/images/image93.png, id=1235, 769.87625pt x 392.46625pt>
 File: figures/images/image93.png Graphic file (type png)
 <use figures/images/image93.png>
 Package pdftex.def Info: figures/images/image93.png  used on input line 136.
@@ -1473,12 +1508,12 @@ Package pdftex.def Info: figures/images/image93.png  used on input line 136.
  [116
 
  <./figures/images/image7.png (PNG copy)> <./figures/images/image93.png (PNG copy)>]
-<figures/images/image56.png, id=1239, 764.8575pt x 375.4025pt>
+<figures/images/image56.png, id=1240, 764.8575pt x 375.4025pt>
 File: figures/images/image56.png Graphic file (type png)
 <use figures/images/image56.png>
 Package pdftex.def Info: figures/images/image56.png  used on input line 140.
 (pdftex.def)             Requested size: 542.04893pt x 266.04501pt.
-<figures/images/image65.png, id=1240, 766.865pt x 378.41376pt>
+<figures/images/image65.png, id=1241, 766.865pt x 378.41376pt>
 File: figures/images/image65.png Graphic file (type png)
 <use figures/images/image65.png>
 Package pdftex.def Info: figures/images/image65.png  used on input line 142.
@@ -1486,12 +1521,12 @@ Package pdftex.def Info: figures/images/image65.png  used on input line 142.
  [117
 
  <./figures/images/image56.png (PNG copy)> <./figures/images/image65.png (PNG copy)>]
-<figures/images/image103.png, id=1245, 759.83875pt x 376.40625pt>
+<figures/images/image103.png, id=1246, 759.83875pt x 376.40625pt>
 File: figures/images/image103.png Graphic file (type png)
 <use figures/images/image103.png>
 Package pdftex.def Info: figures/images/image103.png  used on input line 146.
 (pdftex.def)             Requested size: 542.04001pt x 268.51387pt.
-<figures/images/image97.png, id=1246, 758.835pt x 372.39125pt>
+<figures/images/image97.png, id=1247, 758.835pt x 372.39125pt>
 File: figures/images/image97.png Graphic file (type png)
 <use figures/images/image97.png>
 Package pdftex.def Info: figures/images/image97.png  used on input line 148.
@@ -1499,12 +1534,12 @@ Package pdftex.def Info: figures/images/image97.png  used on input line 148.
  [118
 
  <./figures/images/image103.png (PNG copy)> <./figures/images/image97.png (PNG copy)>]
-<figures/images/image143.png, id=1251, 769.87625pt x 371.3875pt>
+<figures/images/image143.png, id=1252, 769.87625pt x 371.3875pt>
 File: figures/images/image143.png Graphic file (type png)
 <use figures/images/image143.png>
 Package pdftex.def Info: figures/images/image143.png  used on input line 152.
 (pdftex.def)             Requested size: 542.058pt x 261.4882pt.
-<figures/images/image5.png, id=1252, 763.85374pt x 369.38pt>
+<figures/images/image5.png, id=1253, 763.85374pt x 369.38pt>
 File: figures/images/image5.png Graphic file (type png)
 <use figures/images/image5.png>
 Package pdftex.def Info: figures/images/image5.png  used on input line 154.
@@ -1512,12 +1547,12 @@ Package pdftex.def Info: figures/images/image5.png  used on input line 154.
  [119
 
  <./figures/images/image143.png (PNG copy)> <./figures/images/image5.png (PNG copy)>]
-<figures/images/image92.png, id=1257, 761.84625pt x 374.39874pt>
+<figures/images/image92.png, id=1258, 761.84625pt x 374.39874pt>
 File: figures/images/image92.png Graphic file (type png)
 <use figures/images/image92.png>
 Package pdftex.def Info: figures/images/image92.png  used on input line 158.
 (pdftex.def)             Requested size: 542.04224pt x 266.3791pt.
-<figures/images/image140.png, id=1258, 768.8725pt x 372.39125pt>
+<figures/images/image140.png, id=1259, 768.8725pt x 372.39125pt>
 File: figures/images/image140.png Graphic file (type png)
 <use figures/images/image140.png>
 Package pdftex.def Info: figures/images/image140.png  used on input line 160.
@@ -1525,12 +1560,12 @@ Package pdftex.def Info: figures/images/image140.png  used on input line 160.
  [120
 
  <./figures/images/image92.png (PNG copy)> <./figures/images/image140.png (PNG copy)>]
-<figures/images/image31.png, id=1264, 770.88pt x 378.41376pt>
+<figures/images/image31.png, id=1265, 770.88pt x 378.41376pt>
 File: figures/images/image31.png Graphic file (type png)
 <use figures/images/image31.png>
 Package pdftex.def Info: figures/images/image31.png  used on input line 164.
 (pdftex.def)             Requested size: 542.02368pt x 266.07152pt.
-<figures/images/image126.png, id=1265, 769.87625pt x 377.41pt>
+<figures/images/image126.png, id=1266, 769.87625pt x 377.41pt>
 File: figures/images/image126.png Graphic file (type png)
 <use figures/images/image126.png>
 Package pdftex.def Info: figures/images/image126.png  used on input line 166.
@@ -1538,12 +1573,12 @@ Package pdftex.def Info: figures/images/image126.png  used on input line 166.
  [121
 
  <./figures/images/image31.png (PNG copy)> <./figures/images/image126.png (PNG copy)>]
-<figures/images/image114.png, id=1270, 765.86125pt x 374.39874pt>
+<figures/images/image114.png, id=1271, 765.86125pt x 374.39874pt>
 File: figures/images/image114.png Graphic file (type png)
 <use figures/images/image114.png>
 Package pdftex.def Info: figures/images/image114.png  used on input line 170.
 (pdftex.def)             Requested size: 542.04744pt x 264.98517pt.
-<figures/images/image137.png, id=1271, 765.86125pt x 371.3875pt>
+<figures/images/image137.png, id=1272, 765.86125pt x 371.3875pt>
 File: figures/images/image137.png Graphic file (type png)
 <use figures/images/image137.png>
 Package pdftex.def Info: figures/images/image137.png  used on input line 172.
@@ -1551,12 +1586,12 @@ Package pdftex.def Info: figures/images/image137.png  used on input line 172.
  [122
 
  <./figures/images/image114.png (PNG copy)> <./figures/images/image137.png (PNG copy)>]
-<figures/images/image49.png, id=1276, 765.86125pt x 368.37625pt>
+<figures/images/image49.png, id=1277, 765.86125pt x 368.37625pt>
 File: figures/images/image49.png Graphic file (type png)
 <use figures/images/image49.png>
 Package pdftex.def Info: figures/images/image49.png  used on input line 176.
 (pdftex.def)             Requested size: 542.04744pt x 260.72267pt.
-<figures/images/image33.png, id=1277, 772.8875pt x 387.4475pt>
+<figures/images/image33.png, id=1278, 772.8875pt x 387.4475pt>
 File: figures/images/image33.png Graphic file (type png)
 <use figures/images/image33.png>
 Package pdftex.def Info: figures/images/image33.png  used on input line 178.
@@ -1564,12 +1599,12 @@ Package pdftex.def Info: figures/images/image33.png  used on input line 178.
  [123
 
  <./figures/images/image49.png (PNG copy)> <./figures/images/image33.png (PNG copy)>]
-<figures/images/image138.png, id=1282, 764.8575pt x 378.41376pt>
+<figures/images/image138.png, id=1283, 764.8575pt x 378.41376pt>
 File: figures/images/image138.png Graphic file (type png)
 <use figures/images/image138.png>
 Package pdftex.def Info: figures/images/image138.png  used on input line 182.
 (pdftex.def)             Requested size: 542.04893pt x 268.17906pt.
-<figures/images/image108.png, id=1283, 769.87625pt x 375.4025pt>
+<figures/images/image108.png, id=1284, 769.87625pt x 375.4025pt>
 File: figures/images/image108.png Graphic file (type png)
 <use figures/images/image108.png>
 Package pdftex.def Info: figures/images/image108.png  used on input line 184.
@@ -1577,12 +1612,12 @@ Package pdftex.def Info: figures/images/image108.png  used on input line 184.
  [124
 
  <./figures/images/image138.png (PNG copy)> <./figures/images/image108.png (PNG copy)>]
-<figures/images/image14.png, id=1288, 763.85374pt x 375.4025pt>
+<figures/images/image14.png, id=1289, 763.85374pt x 375.4025pt>
 File: figures/images/image14.png Graphic file (type png)
 <use figures/images/image14.png>
 Package pdftex.def Info: figures/images/image14.png  used on input line 188.
 (pdftex.def)             Requested size: 542.04855pt x 266.39442pt.
-<figures/images/image121.png, id=1289, 761.84625pt x 370.38374pt>
+<figures/images/image121.png, id=1290, 761.84625pt x 370.38374pt>
 File: figures/images/image121.png Graphic file (type png)
 <use figures/images/image121.png>
 Package pdftex.def Info: figures/images/image121.png  used on input line 190.
@@ -1590,12 +1625,12 @@ Package pdftex.def Info: figures/images/image121.png  used on input line 190.
  [125
 
  <./figures/images/image14.png (PNG copy)> <./figures/images/image121.png (PNG copy)>]
-<figures/images/image1.png, id=1294, 762.85pt x 369.38pt>
+<figures/images/image1.png, id=1295, 762.85pt x 369.38pt>
 File: figures/images/image1.png Graphic file (type png)
 <use figures/images/image1.png>
 Package pdftex.def Info: figures/images/image1.png  used on input line 194.
 (pdftex.def)             Requested size: 542.04634pt x 262.46454pt.
-<figures/images/image21.png, id=1295, 764.8575pt x 374.39874pt>
+<figures/images/image21.png, id=1296, 764.8575pt x 374.39874pt>
 File: figures/images/image21.png Graphic file (type png)
 <use figures/images/image21.png>
 Package pdftex.def Info: figures/images/image21.png  used on input line 196.
@@ -1603,12 +1638,12 @@ Package pdftex.def Info: figures/images/image21.png  used on input line 196.
  [126
 
  <./figures/images/image1.png (PNG copy)> <./figures/images/image21.png (PNG copy)>]
-<figures/images/image24.png, id=1301, 764.8575pt x 379.4175pt>
+<figures/images/image24.png, id=1302, 764.8575pt x 379.4175pt>
 File: figures/images/image24.png Graphic file (type png)
 <use figures/images/image24.png>
 Package pdftex.def Info: figures/images/image24.png  used on input line 200.
 (pdftex.def)             Requested size: 542.04893pt x 268.89041pt.
-<figures/images/image135.png, id=1302, 766.865pt x 373.395pt>
+<figures/images/image135.png, id=1303, 766.865pt x 373.395pt>
 File: figures/images/image135.png Graphic file (type png)
 <use figures/images/image135.png>
 Package pdftex.def Info: figures/images/image135.png  used on input line 202.
@@ -1616,12 +1651,12 @@ Package pdftex.def Info: figures/images/image135.png  used on input line 202.
  [127
 
  <./figures/images/image24.png (PNG copy)> <./figures/images/image135.png (PNG copy)>]
-<figures/images/image40.png, id=1307, 763.85374pt x 376.40625pt>
+<figures/images/image40.png, id=1308, 763.85374pt x 376.40625pt>
 File: figures/images/image40.png Graphic file (type png)
 <use figures/images/image40.png>
 Package pdftex.def Info: figures/images/image40.png  used on input line 206.
 (pdftex.def)             Requested size: 542.04855pt x 267.1067pt.
-<figures/images/image53.png, id=1308, 762.85pt x 374.39874pt>
+<figures/images/image53.png, id=1309, 762.85pt x 374.39874pt>
 File: figures/images/image53.png Graphic file (type png)
 <use figures/images/image53.png>
 Package pdftex.def Info: figures/images/image53.png  used on input line 208.
@@ -1629,12 +1664,12 @@ Package pdftex.def Info: figures/images/image53.png  used on input line 208.
  [128
 
  <./figures/images/image40.png (PNG copy)> <./figures/images/image53.png (PNG copy)>]
-<figures/images/image16.png, id=1313, 769.87625pt x 381.425pt>
+<figures/images/image16.png, id=1314, 769.87625pt x 381.425pt>
 File: figures/images/image16.png Graphic file (type png)
 <use figures/images/image16.png>
 Package pdftex.def Info: figures/images/image16.png  used on input line 212.
 (pdftex.def)             Requested size: 542.058pt x 268.55545pt.
-<figures/images/image139.png, id=1314, 771.88374pt x 376.40625pt>
+<figures/images/image139.png, id=1315, 771.88374pt x 376.40625pt>
 File: figures/images/image139.png Graphic file (type png)
 <use figures/images/image139.png>
 Package pdftex.def Info: figures/images/image139.png  used on input line 214.
@@ -1642,12 +1677,12 @@ Package pdftex.def Info: figures/images/image139.png  used on input line 214.
  [129
 
  <./figures/images/image16.png (PNG copy)> <./figures/images/image139.png (PNG copy)>]
-<figures/images/image79.png, id=1319, 764.8575pt x 370.38374pt>
+<figures/images/image79.png, id=1320, 764.8575pt x 370.38374pt>
 File: figures/images/image79.png Graphic file (type png)
 <use figures/images/image79.png>
 Package pdftex.def Info: figures/images/image79.png  used on input line 218.
 (pdftex.def)             Requested size: 542.04893pt x 262.48825pt.
-<figures/images/image70.png, id=1320, 768.8725pt x 372.39125pt>
+<figures/images/image70.png, id=1321, 768.8725pt x 372.39125pt>
 File: figures/images/image70.png Graphic file (type png)
 <use figures/images/image70.png>
 Package pdftex.def Info: figures/images/image70.png  used on input line 220.
@@ -1655,12 +1690,12 @@ Package pdftex.def Info: figures/images/image70.png  used on input line 220.
  [130
 
  <./figures/images/image79.png (PNG copy)> <./figures/images/image70.png (PNG copy)>]
-<figures/images/image68.png, id=1325, 764.8575pt x 384.43625pt>
+<figures/images/image68.png, id=1326, 764.8575pt x 384.43625pt>
 File: figures/images/image68.png Graphic file (type png)
 <use figures/images/image68.png>
 Package pdftex.def Info: figures/images/image68.png  used on input line 224.
 (pdftex.def)             Requested size: 542.04893pt x 272.44716pt.
-<figures/images/image12.png, id=1326, 759.83875pt x 374.39874pt>
+<figures/images/image12.png, id=1327, 759.83875pt x 374.39874pt>
 File: figures/images/image12.png Graphic file (type png)
 <use figures/images/image12.png>
 Package pdftex.def Info: figures/images/image12.png  used on input line 226.
@@ -1847,12 +1882,12 @@ Package pdftex.def Info: figures/images/image12.png  used on input line 102.
 
 ]) (./sections/D_appendix_pm.tex
 Appendix E.
-<figures/images/image131.png, id=1400, 1023.07219pt x 537.50812pt>
+<figures/images/image131.png, id=1401, 1023.07219pt x 537.50812pt>
 File: figures/images/image131.png Graphic file (type png)
 <use figures/images/image131.png>
 Package pdftex.def Info: figures/images/image131.png  used on input line 9.
 (pdftex.def)             Requested size: 542.02501pt x 284.77132pt.
-<figures/images/image28.png, id=1401, 1089.31969pt x 560.0925pt>
+<figures/images/image28.png, id=1402, 1089.31969pt x 560.0925pt>
 File: figures/images/image28.png Graphic file (type png)
 <use figures/images/image28.png>
 Package pdftex.def Info: figures/images/image28.png  used on input line 16.
@@ -1881,9 +1916,9 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  75i,13n,79p,1802b,737s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb>
-Output written on main.pdf (151 pages, 11751364 bytes).
+Output written on main.pdf (151 pages, 11777639 bytes).
 PDF statistics:
- 1548 PDF objects out of 1728 (max. 8388607)
+ 1549 PDF objects out of 1728 (max. 8388607)
  1172 compressed objects within 12 object streams
  329 named destinations out of 1000 (max. 500000)
  47055 words of extra memory for PDF output out of 51595 (max. 10000000)
