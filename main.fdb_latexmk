@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1797748045.86335 "/Users/tim/Downloads/capstone-report-2.5-andrew/main.tex" "main.pdf" "main" 1797748048.93154 0
+["pdflatex"] 1797748983.59084 "/Users/tim/Downloads/capstone-report-2.5-andrew/main.tex" "main.pdf" "main" 1797748986.79127 0
   "/Users/tim/Downloads/capstone-report-2.5-andrew/main.tex" 1797737254 4698 afacffc9208403136e1573b52101aef4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -269,10 +269,10 @@
   "figures/images/image98.png" 1797737254 160278 ebd41b40d883850b4b5fe0669f867c85 ""
   "figures/images/image99.png" 1797737254 94688 da8e6e762e4f808afaa4249b5bbbe9b6 ""
   "figures/logo_csusm.png" 1797737254 8098 3cbbc4f2d900fee38ca355480507244f ""
-  "main.aux" 1797748048.83889 26496 1cf0eec5e2450a558290316f3b4884c5 "pdflatex"
-  "main.out" 1797748048.8406 18355 144ce3fe04a8a70588fce52e9ec12007 "pdflatex"
+  "main.aux" 1797748986.69633 26496 1cf0eec5e2450a558290316f3b4884c5 "pdflatex"
+  "main.out" 1797748986.69793 18355 144ce3fe04a8a70588fce52e9ec12007 "pdflatex"
   "main.tex" 1797737254 4698 afacffc9208403136e1573b52101aef4 ""
-  "main.toc" 1797748048.84081 10896 9148b1063b7c9e4609795fbb7472f1bc "pdflatex"
+  "main.toc" 1797748986.6981 10896 9148b1063b7c9e4609795fbb7472f1bc "pdflatex"
   "sections/01_abstract.tex" 1797737254 1648 aa4ec9870ba1f44e9b9b970a3a7ff789 ""
   "sections/02_revision_history.tex" 1797737254 1115 0b9e239799783d971710db22fdd4e4a7 ""
   "sections/03_problem_statement.tex" 1797737254 4967 2acbf78d4eb9bb5cb5e323e3e9c0105c ""
@@ -281,7 +281,7 @@
   "sections/06_system_design.tex" 1797737254 18508 07c1bd48576db498439efaa102b8ed79 ""
   "sections/07_system_implementation.tex" 1797748042.41302 13325 9901be1d7d4c7d0b33ea1805bba4800d ""
   "sections/08_system_testing.tex" 1797737254 7883 197fc7c26ccf4169eb288ecc15fc9f55 ""
-  "sections/09_challenges.tex" 1797747673.00083 6715 cd2188f060a8bcae7ea23449d1bf2746 ""
+  "sections/09_challenges.tex" 1797748983.39948 6769 06bb42b840a4467102fb31cc897fa53c ""
   "sections/10_system_manuals.tex" 1797737254 5842 457a12204aa8ea620772c141f97e0acd ""
   "sections/11_conclusion.tex" 1797737254 2963 901b8d32072825d5835d6e2c2fc64e47 ""
   "sections/12_references.tex" 1797737254 420 160a23094c87a16b2838be2157fd8472 ""
