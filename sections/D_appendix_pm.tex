@@ -1,0 +1,58 @@
+\chapter{Appendix PM --- Project Management Report}
+
+Version 1.0 - 10/19/2026
+
+Currently, our group is using a task board to prevent duplicate work and log of work done as requested by the sponsor. Since the project is still in the planning phase due to various factors, the task board still has some of our early prototyping ideas.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{images/image131.png}
+  \caption{Task Log.}
+  \label{fig:appendix-pm-task-log}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{images/image28.png}
+  \caption{Work Log.}
+  \label{fig:appendix-pm-work-log}
+\end{figure}
+
+The project proposal from our sponsor has also defined several milestones, with the goal of milestones up to 6A being completed by the end of the first semester. Since we have been in the exploratory stage of prototyping and deciding upon the right development stack, we have currently completed most pre-implementation tasks in Milestones 1 and 2 with the exception of designing the full simulation which requires more sponsor involvement to answer questions about component dimensions and realistic motion profile capabilities.
+
+\section*{Project Milestones}
+\begin{description}[style=nextline,leftmargin=2.5cm]
+\item[Milestone 1 - Requirements and System Understanding]
+Students become familiar with cookie test handlers and refine project requirements.
+Deliverables: Refined requirements; Use cases; Initial machine-flow diagram.
+
+\item[Milestone 2 --- Architecture and Design]
+Develop: Software architecture; Domain model; Component interfaces; Simulation design; Visualization concept. A design review should be conducted with the company sponsor before significant implementation begins.
+
+\item[Milestone 3 --- Core Simulation Prototype]
+Implement: Device; DeviceLocation; Station; Mechanism; Storage; Basic simulation engine. At this stage, the simulation may operate without significant graphics.
+
+\item[Milestone 4A --- Basic Material Handling]
+Implement: Input tray; Output tray; One pick-and-place mechanism; Package transfers; Material routing.
+
+\item[Milestone 5A --- Basic Processing Stations]
+Implement: Vision Station; Electrical Test Station; PASS/FAIL routing.
+
+\item[Milestone 6A --- Basic Visualization]
+Implement: Machine overview; Device rendering; Package movement; Basic mechanism animations; Station status; Storage visualization.
+
+\item[Milestone 4B --- Complete Material Handling]
+Potential requirements: Multiple devices simultaneously; Multiple pick-and-place mechanism; Multiple test sites; Shuttle; Buffer; Storage occupancy; Concurrent operations.
+
+\item[Milestone 5B --- Complete Processing Model]
+Potential Requirements: Improvement of station abstractions and state machines; Multi-site test; Configurable processing times; Conditional routing; Limited simulated failure conditions.
+
+\item[Milestone 6B --- Complete Visualization]
+Potential Additions: Smoother mechanism animation; Multiple device motion; Device selection; Storage occupancy visualization; Station status; Machine status; Device information panel; Zoom/pan if appropriate.
+
+\item[Milestone 7 --- API and Diagnostics]
+Implement: Simulation API; Component queries; Device queries; Event log; Device trace.
+
+\item[Milestone 8 --- Integration and Final Demonstration]
+Complete: System integration; Testing; Documentation; Final demonstration.
+\end{description}

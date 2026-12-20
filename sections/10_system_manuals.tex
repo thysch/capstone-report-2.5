@@ -1,0 +1,103 @@
+\chapter{System Manuals}
+
+\section{Instructions for System Development}
+
+\subsection{How to set up development environment}
+
+To clone repo:
+
+\begin{enumerate}
+    \item Install Godot
+    \item Open terminal where you want to install the project (Godot projects folder, do not create new folder or use existing Godot project folder)
+    \item Run: \texttt{git clone https://github.com/thysch/semisim3 [yourFolderName\_Optional]}
+    \item Open Godot and click Import from the initial project select window, select the folder that was created
+    \item In addition for C\# development would be your choice of IDE.
+    \item For debugging or running the program, you'll need to link C\# backend by creating a node in Godot named SimulationWorld and linking it to the SimulationWorld.cs file.
+\end{enumerate}
+
+\textbf{Visual Studios debugging setup:}
+\begin{enumerate}
+    \setcounter{enumi}{6}
+    \item For Visual Studios, Open Godot $>$ Editor $>$ Editor Settings $>$ .NET Editor $>$ Set external editor to Visual Studios.
+    \item Generate C\# project solution by clicking Project $>$ Tools $>$ C\# $>$ Create C\# Solution
+\end{enumerate}
+
+\textbf{VScode debugging setup:}
+\begin{enumerate}
+    \setcounter{enumi}{6}
+    \item Ensure C\# Dev Kit is installed.
+    \Needspace{290pt}
+    \item Ensure task.json is configured appropriately.
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.68\linewidth,height=0.38\textheight,keepaspectratio]{images/image32.png}
+\caption{Task.json Code Snippet.}
+\label{fig:vscode-task-json}
+\end{figure}
+    \item Update the launch.json accordingly.
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.97\linewidth,height=0.42\textheight,keepaspectratio]{images/image34.png}
+\caption{Launch.json Code Snippet.}
+\label{fig:vscode-launch-json}
+\end{figure}
+\end{enumerate}
+
+\textbf{For JetBrains Rider:}
+\begin{enumerate}
+    \setcounter{enumi}{6}
+    \item Install the Godot support plugins inside Rider.
+    \item Set Rider as your external editor in Godot. (Editor Settings $>$ .Net $>$ Editor)
+    \item Open project solution (.sln) in Rider
+    \item Rider will automatically generate your configuration.
+\end{enumerate}
+
+\subsection{Notes on system further extension}
+
+This system was designed to be both modular and extendable as the separation between simulation logic and graphical visualization allows developers to introduce new functionality without requiring constant redesigns.
+
+The addition of new machine components should be implemented within the C\# domain model. These components should encompass their own data and states while following the ownership relationships established by the machine model.
+
+Machine layouts and component properties should be represented through JSON configuration files whenever possible and when adding configurable properties the associated configuration schemas and validation logic must also be updated.
+
+The visualization receives information from the simulation through events and DTOs. Any extensions to the visualization layer should avoid placing machine processing rules into the graphical scripts to maintain the separation of the visualization and the simulation layers.
+
+\section{Instructions for System Deployment}
+
+\subsection{Platform Requirements}
+
+The current application is designed as a desktop application using the Godot graphical engine and a C\# simulation backend. The application is targeting cross platform deployment including Windows, Linux, and macOS.
+
+The following software is required to run the project from its source code:
+\begin{itemize}
+    \item Godot 4.7.2
+    \item A compatible .NET SDK and runtime for the C\# simulation
+    \item C\# IDE is needed for development
+\end{itemize}
+
+\subsection{System Installation}
+
+The current prototype can be obtained directly from the project repository using Godot and the following is the procedure to describe how to install the development version of the application
+
+\textbf{Step 1: Install Required Software} \\
+Install Godot 4.7.2 with C\#/.NET support and the compatible .NET SDK
+
+\textbf{Step 2: Obtain Project Source Code} \\
+Open a terminal in the directory where the application will then be stored. Clone the project repository using:
+\begin{verbatim}
+git clone https://github.com/thysch/semisim3 [yourFolderName_Optional]
+\end{verbatim}
+
+\textbf{Step 3: Import Project Into Godot} \\
+Launch Godot and click Import from the initial project window. Select the folder that contains the project source code.
+
+\textbf{Step 4: Launch Application} \\
+Select Run Project to launch the application.
+
+\section{Instruction for System End Users}
+
+These are the instructions for end users who wish to operate the application and interact with the automated handler simulation. Once the application has been installed the application can be launched using the run project button
+
+Users can control the simulation through playback controls provided within the graphical interface. The start button begins the simulation execution from the initial state. The pause button suspends the current simulation. The resume button continues the simulation execution after it has already been paused. The reset button returns the simulation to its initial state and resets the simulation time. The step button advances the simulation time by the set step amount only.
+
+The tick counter indicates the amount of ticks since the simulation began while the simulation time is the time in seconds. The status indicator indicates the current status of the simulation and displays either running, paused, or stopped. A status of running indicates the simulation is currently active. A paused status means the simulation isn't currently running but is in the middle of an active simulation. A stopped status means the simulation isn't currently running and a simulation hasn't been initiated yet.

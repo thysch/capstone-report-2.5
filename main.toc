@@ -1,0 +1,120 @@
+\contentsline {chapter}{\numberline {1}Abstract}{4}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Revision History}{5}{chapter.2}%
+\contentsline {chapter}{\numberline {3}Problem Statement}{6}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Business Background}{6}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Needs}{7}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Objectives}{7}{section.3.3}%
+\contentsline {chapter}{\numberline {4}Requirements}{8}{chapter.4}%
+\contentsline {section}{\numberline {4.1}User Requirements}{8}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Glossary of Relevant Domain Language}{9}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}User Groups}{10}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}Project Context}{10}{subsection.4.1.3}%
+\contentsline {subsection}{\numberline {4.1.4}Functional Requirements}{10}{subsection.4.1.4}%
+\contentsline {subsubsection}{Project Scope (Use Case Diagram)}{11}{subsection.4.1.4}%
+\contentsline {subsubsection}{User Scenarios (Use Case Index)}{12}{figure.caption.4}%
+\contentsline {subsubsection}{User Functional Requirements}{12}{figure.caption.5}%
+\contentsline {subsection}{\numberline {4.1.5}Non-functional Requirements}{13}{subsection.4.1.5}%
+\contentsline {subsubsection}{Product: Usability Requirements}{13}{subsection.4.1.5}%
+\contentsline {subsubsection}{Product: Performance Requirements}{13}{subsection.4.1.5}%
+\contentsline {subsubsection}{Product: Availability / Reliability / Security}{13}{subsection.4.1.5}%
+\contentsline {subsubsection}{Organizational: Development Requirements}{13}{subsection.4.1.5}%
+\contentsline {subsubsection}{Organizational: Operational Requirements}{13}{subsection.4.1.5}%
+\contentsline {subsubsection}{Organizational: Environmental Requirements}{13}{subsection.4.1.5}%
+\contentsline {subsubsection}{External: Legislative Requirements on Safety/Security}{13}{subsection.4.1.5}%
+\contentsline {subsubsection}{External: Cultural and Social Requirements}{13}{subsection.4.1.5}%
+\contentsline {subsubsection}{External: Interoperability Requirements}{14}{subsection.4.1.5}%
+\contentsline {section}{\numberline {4.2}System Requirements}{14}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Functional Requirements}{14}{subsection.4.2.1}%
+\contentsline {subsubsection}{System Functional Requirements}{14}{subsection.4.2.1}%
+\contentsline {subsubsection}{Data Requirements}{17}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Non-functional Requirements}{17}{subsection.4.2.2}%
+\contentsline {subsubsection}{Product: Usability Requirements}{17}{subsection.4.2.2}%
+\contentsline {subsubsection}{Product: Performance Requirements}{18}{subsection.4.2.2}%
+\contentsline {subsubsection}{Product: Availability / Reliability / Security}{18}{subsection.4.2.2}%
+\contentsline {subsubsection}{Organizational: Development Requirements}{18}{subsection.4.2.2}%
+\contentsline {subsubsection}{Organizational: Operational Requirements}{18}{subsection.4.2.2}%
+\contentsline {subsubsection}{Organizational: Environmental Requirements}{19}{subsection.4.2.2}%
+\contentsline {subsubsection}{External: Legislative Requirements on Safety/Security}{19}{subsection.4.2.2}%
+\contentsline {subsubsection}{External: Cultural and Social Requirements}{19}{subsection.4.2.2}%
+\contentsline {subsubsection}{External: Interoperability Requirements}{19}{subsection.4.2.2}%
+\contentsline {section}{\numberline {4.3}Requirements Trace Table}{19}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Non-Functional Requirements}{19}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Functional Requirements}{20}{subsection.4.3.2}%
+\contentsline {chapter}{\numberline {5}Exploratory Studies}{21}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Relevant Development Frameworks}{21}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Framework Exploration}{21}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Main Development tools}{21}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2}Relevant Solution Techniques}{22}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Choice to use Godot}{22}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Required Algorithms}{23}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}Broader Impact}{24}{section.5.3}%
+\contentsline {chapter}{\numberline {6}System Design}{25}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Architectural Design}{25}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}High Level Architectural Overview}{25}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}High Level Overview of the Presentation (Graphical) Layer}{26}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}Structural Design}{27}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Layered Architecture Diagram}{27}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Machine Model Diagram}{28}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Simulation Engine Design}{29}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {6.2.4}Runtime Design}{29}{subsection.6.2.4}%
+\contentsline {subsection}{\numberline {6.2.5}Command Design}{30}{subsection.6.2.5}%
+\contentsline {subsection}{\numberline {6.2.6}Snapshot Design}{30}{subsection.6.2.6}%
+\contentsline {subsection}{\numberline {6.2.7}Visualization Design}{31}{subsection.6.2.7}%
+\contentsline {subsection}{\numberline {6.2.8}Component Design}{32}{subsection.6.2.8}%
+\contentsline {section}{\numberline {6.3}User Interface Design}{33}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Current UI Implementation}{33}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Current UI Design}{34}{subsection.6.3.2}%
+\contentsline {subsection}{\numberline {6.3.3}Future UI Design}{35}{subsection.6.3.3}%
+\contentsline {subsection}{\numberline {6.3.4}Developing UI Design}{36}{subsection.6.3.4}%
+\contentsline {section}{\numberline {6.4}Behavioral Design}{36}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}State Diagram}{36}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Command State Event Flow Diagram}{37}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Event Flow and Runtime Tick Flow}{38}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Station State Diagram and Work Flow Diagram}{39}{subsection.6.4.4}%
+\contentsline {section}{\numberline {6.5}Design Alternatives \& Decision Rationale}{40}{section.6.5}%
+\contentsline {chapter}{\numberline {7}System Implementation}{41}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Programming Languages \& Tools}{41}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Coding Conventions}{41}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Code Version Control}{41}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Implementation Alternatives \& Decision Rationale}{42}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}Configuration Hierarchy and Settings Organization}{42}{subsection.7.4.1}%
+\contentsline {subsection}{\numberline {7.4.2}Component Positioning Dependencies}{42}{subsection.7.4.2}%
+\contentsline {subsection}{\numberline {7.4.3}Support new machine configurations and component types}{43}{subsection.7.4.3}%
+\contentsline {section}{\numberline {7.5}Consistency of Code Implementation on Chosen Design}{43}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Hierarchical Settings Implementation}{43}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}Component Positioning Dependencies Implementation}{44}{subsection.7.5.2}%
+\contentsline {section}{\numberline {7.6}Analysis of Key Algorithms}{44}{section.7.6}%
+\contentsline {subsection}{\numberline {7.6.1}Algorithm 1: Pickup Planning}{44}{subsection.7.6.1}%
+\contentsline {subsection}{\numberline {7.6.2}Algorithm 2: Motion Profiles}{45}{subsection.7.6.2}%
+\contentsline {subsection}{\numberline {7.6.3}Algorithm 3: Concurrent Scheduling}{45}{subsection.7.6.3}%
+\contentsline {chapter}{\numberline {8}System Testing}{46}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Test Automation Framework}{46}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Steps for Installing Test Framework}{46}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}Steps for Running Test Cases}{47}{subsection.8.1.2}%
+\contentsline {section}{\numberline {8.2}Test Case Designs}{48}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Test Execution Reports}{48}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Meeting Functional Requirements}{48}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Meeting Non-Functional Requirements}{49}{section.8.5}%
+\contentsline {chapter}{\numberline {9}Challenges \& Open Issues}{50}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Challenges Faced in Requirements Engineering}{50}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Challenges faced in System Development}{50}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Open Issues \& Ideas for Solutions}{51}{section.9.3}%
+\contentsline {chapter}{\numberline {10}System Manuals}{52}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Instructions for System Development}{52}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}How to set up development environment}{52}{subsection.10.1.1}%
+\contentsline {subsection}{\numberline {10.1.2}Notes on system further extension}{54}{subsection.10.1.2}%
+\contentsline {section}{\numberline {10.2}Instructions for System Deployment}{54}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Platform Requirements}{54}{subsection.10.2.1}%
+\contentsline {subsection}{\numberline {10.2.2}System Installation}{54}{subsection.10.2.2}%
+\contentsline {section}{\numberline {10.3}Instruction for System End Users}{55}{section.10.3}%
+\contentsline {chapter}{\numberline {11}Conclusion}{56}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Achievement}{56}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Lessons Learned}{56}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Acknowledgment}{56}{section.11.3}%
+\contentsline {chapter}{\numberline {12}References}{58}{chapter.12}%
+\contentsline {chapter}{\numberline {A}Appendix U --- Use Cases}{59}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Appendix R --- Requirements}{76}{appendix.B}%
+\contentsline {chapter}{\numberline {C}Appendix T --- Testing}{96}{appendix.C}%
+\contentsline {section}{Appendix TE --- Test Execution Reports}{116}{section*.32}%
+\contentsline {chapter}{\numberline {D}Appendix TE --- Test Execution Reports}{132}{appendix.D}%
+\contentsline {chapter}{\numberline {E}Appendix PM --- Project Management Report}{148}{appendix.E}%

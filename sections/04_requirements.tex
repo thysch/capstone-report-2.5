@@ -1,0 +1,457 @@
+\chapter{Requirements}
+
+Most of the requirements follow the system requirements established by the sponsor's proposal which details how the digital twin should be represented as a software application. A large portion of functional requirements had been established by our corporate sponsor. Our team had mapped out nearly all of the non-functional requirements such as performance and usability.
+
+The user requirements are based on many user requirements that we found in many simulations and digital twin platforms that relate to user experiences.
+
+\section{User Requirements}
+
+The user requirements in the following sections represent how users will interact with the simulation through UI and API controls in affecting how the overall simulation and its operations are played out.
+
+\subsection{Glossary of Relevant Domain Language}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{|l|X|}
+\hline
+\textbf{Term} & \textbf{Definition} \\
+\hline
+App Settings Configuration File &
+The configuration JSON file which contains machine independent user settings for the application. \\
+\hline
+Crackle &
+The change in Snap over time (5th derivative of position). \\
+\hline
+Handler Component &
+An individual, primary component of the automated test handler such as the Pick and Place Handler, Shuttle, or Test Site. \\
+\hline
+Jerk &
+The change in acceleration over time (3rd derivative of position). \\
+\hline
+Machine Recipe Configuration File &
+The machine-specific configuration JSON file which is used to define the custom configuration of an automated test handler. \\
+\hline
+Motion Profile &
+A description of the change in position, velocity, or acceleration over time which defines how a mechanical component moves linearly. \\
+\hline
+Nozzle &
+The component which is attached to the pick and place head. It is used to pick up and place devices using controlled suction. Multiple nozzles may be used in conjunction for larger devices. \\
+\hline
+Pick and Place Handler &
+A 2-axis gantry system which is used to move the pick and place head in order to transport cookie samples throughout the machine. \\
+\hline
+Pick and Place Head &
+The component which is moved by the X and Y axes of the pick and place handler. Typically has an array of $4\times2$ nozzles which can change its pitch and extend and retract vertically at some stroke. \\
+\hline
+Pocket &
+A depression in some component which is designed to hold a cookie sample of a certain size. \\
+\hline
+Pop &
+The change in Crackle over time (6th derivative of position). \\
+\hline
+Test Cookie &
+The components which are processed by the automated test handler. Each device is typically a rectangular sample in the range of $3\times3$\,mm to $110\times110$\,mm, with heights ranging from 1\,mm to 22\,mm. \\
+\hline
+Automated Test Handler (aka ``Machine'') &
+The top-level machine which tests and sorts cookie samples. \\
+\hline
+Snap &
+The change in Jerk over time (4th derivative of position). \\
+\hline
+Testing Station &
+A component of the automated test handler which is used to test devices using visual inspection or electrical testing. \\
+\hline
+Tray &
+A flat plastic rectangular block with shallow pockets which holds the cookie samples. Used for input of components and output sorting. \\
+\hline
+UPH &
+Units Per Hour -- a metric of efficiency in industrial equipment. \\
+\hline
+\end{tabularx}
+\caption{Glossary of Terms.}
+\label{tab:glossary}
+\end{table}
+\pagebreak
+\subsection{User Groups}
+
+\begin{itemize}
+    \item Testers
+    \item Engineers
+    \item Pick and Place Handler Operators
+    \item End-Users and Customers
+\end{itemize}
+
+\subsection{Project Context}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_context_diagram.png}
+\caption{Context Diagram. This high-level overview shows how the operator interacts with the digital twin system. The system provides a primary interface for commands and configurations, and returns data, machine states, and events (job orders) for assessment.}
+\label{fig:context-diagram}
+\end{figure}
+
+\subsection{Functional Requirements}
+
+The functional requirements demonstrate the core functionalities that the digital twin platform will need as indicated by our project sponsor.
+
+\subsubsection{Project Scope (Use Case Diagram)}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_use_case_diagram.png}
+\caption{Use Case Diagram. The user interacts with the system primarily through simulation control (start, pause, stop, reset, speed adjustment) and configuration (create, save, load, validate, and component configuration).}
+\label{fig:use-case-diagram}
+\end{figure}
+
+\subsubsection{User Scenarios (Use Case Index)}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_use_case_table.png}
+\caption{Use Case Index Table summarizing the primary use cases developed for the project.}
+\label{fig:use-case-table}
+\end{figure}
+
+\subsubsection{User Functional Requirements}
+
+\begin{description}[style=nextline,leftmargin=1.2cm]
+    \item[UF-A] The user will want to adjust simulation to either speed up or slow down the simulation. In addition, be able to start, stop, pause, and reset the simulation.
+    \item[UF-B] As an engineer, I want to add or remove stations to test new configurations.
+    \item[UF-C] As a user, I want to be able to configure various components and layout within the Handler. This includes how the Package flows through the system.
+    \item[UF-D] As a user, I want a simulation engine to record events and states for review. So I can rewind and review events within the system.
+    \item[UF-E] As a user, I want to inspect each individual package within each component or transport mechanism. I should be able to select a machine component and view relevant information for review.
+    \item[UF-F] As a user I want to be able to operate the software through API calls. The user will want to be able to control the simulation remotely without relying exclusively on the graphical user interface.
+\end{description}
+
+\subsection{Non-functional Requirements}
+
+\subsubsection{Product: Usability Requirements}
+
+\textbf{UP-01:} The simulation should provide a graphical representation of the system with components being able to be visually distinguished from one another and be able to trace the package as it goes through the system.
+\begin{itemize}
+    \item Graphics should have some level of fidelity.
+    \item Image should not be overly pixelated.
+    \item Zoom functionality may be desired.
+\end{itemize}
+
+\subsubsection{Product: Performance Requirements}
+
+\textbf{UP-02:} The user should be able to view and experience the simulation without any major stutters or disruption to the graphics.
+\begin{itemize}
+    \item Reduce Latency
+    \item Graphical delays from system model
+    \item Prevent simulation freezing from over complexity
+\end{itemize}
+
+\subsubsection{Product: Availability / Reliability / Security}
+
+\textbf{UP-03:} The user should be able to configure the Pick and Place handler's components without causing a major crash or error, and should be able to handle incorrect placement of components.
+
+\subsubsection{Organizational: Development Requirements}
+
+\textbf{UO-01:} As an organization we want the system to be fairly representative of the major components; however, the components should not be directly mirrored to their actual CAD designs.
+
+\subsubsection{Organizational: Operational Requirements}
+
+\textbf{UO-02:} The organization must ensure that routing rules comply with established safety and compliance standards, including preventing routes that could create unsafe conditions and ensuring that all routing decisions adhere to applicable operational and regulatory requirements.
+
+\subsubsection{Organizational: Environmental Requirements}
+
+\textbf{UO-03:} The simulation should not be needlessly taxing on the computer resources and it should be efficient with system resources.
+
+\subsubsection{External: Legislative Requirements on Safety/Security}
+
+\textbf{UE-02:} Users need the simulation to protect against data corruption and invalid memory access so that the simulation can operate safely and reliably.
+
+\subsubsection{External: Cultural and Social Requirements}
+
+Not Applicable.
+
+\subsubsection{External: Interoperability Requirements}
+
+\textbf{UE-01:} Organizations should be able to configure the automated test system using a JSON file. Therefore, API interfaces will be needed for different organizations to interface configuration files with the software.
+
+\section{System Requirements}
+
+\subsection{Functional Requirements}
+
+\subsubsection{System Functional Requirements}
+
+\textbf{SF-B-01:} The system shall maintain a logical software representation of the simulated handler.
+
+The machine model should contain:
+\begin{itemize}
+    \item Machine components
+    \item Device locations
+    \item Test cookies
+    \item Legal material-flow paths
+    \item Current component states
+\end{itemize}
+
+Each important component shall have a unique identifier.
+
+\textbf{SF-A-02:} The simulator should maintain a simulation clock. It should also provide controls to change the speed of the simulation.
+
+Adjust simulation speeds by: $0.5\times$, $1\times$, $2\times$, $5\times$, $10\times$.
+
+\textbf{SF-A-03:} The simulation clock should include the following UI functionality:
+\begin{itemize}
+    \item Start the simulation
+    \item Stop the simulation
+    \item Pause the simulation
+    \item Resume the simulation
+    \item Reset the simulation
+    \item Change simulation speed
+\end{itemize}
+
+\textbf{SF-B-03:} An important aspect of the project is the ability to control the simulation programmatically. The system shall define a software API for accessing the simulator.
+
+\textbf{SF-B-02:} The simulator should contain at least two processing stations.
+
+\begin{itemize}
+    \item \textbf{Vision Station} simulates the inspection of cookie samples with states: Idle, Loading, Processing, Completed, Unloading.
+    \item \textbf{Electrical Station} simulates electrical testing and should support testing multiple devices at a time. The test duration should be configurable and each tested device should receive a test result (PASS / FAILURE).
+\end{itemize}
+
+\textbf{SF-C-01:} The software should introduce the concept of a Device Location representing any place where a cookie sample may legally reside.
+
+Example Locations:
+\begin{itemize}
+    \item \texttt{InputTray.Row3.Column4}
+    \item \texttt{PickHead.Socket1}
+    \item \texttt{VisionStation.Nest}
+    \item \texttt{Shuttle.Position1}
+    \item \texttt{TestSite.4}
+    \item \texttt{OutputTray.Row5.Column2}
+    \item \texttt{RejectTray.Row1.Column6}
+\end{itemize}
+
+\textbf{SF-C-02:} The simulator shall support moving a cookie sample from one valid location to another.
+
+A transfer operation should contain parameters such as:
+\begin{itemize}
+    \item Device ID
+    \item Source Location
+    \item Destination location
+    \item Transport mechanism
+    \item Movement duration
+\end{itemize}
+
+Before performing a transfer, the simulation should verify that:
+\begin{itemize}
+    \item The source contains the requested device.
+    \item The destination is available.
+    \item The requested movement is permitted.
+\end{itemize}
+
+\textbf{SF-D-01:} The project shall include a software simulation engine that is logically independent from the graphical visualization.
+
+The simulation engine shall be responsible for:
+\begin{itemize}
+    \item Maintaining machine state;
+    \item Maintaining cookie sample state;
+    \item Executing operations;
+    \item Scheduling simulated activities;
+    \item Updating device locations;
+    \item Executing station processing;
+    \item Determining routing;
+    \item Generating simulation events.
+\end{itemize}
+
+\textbf{SF-D-02:} The architecture should make use of simulation events so that the system can be driven by various events within the system.
+
+Event-Based Operation may include the following events:
+\begin{itemize}
+    \item SimulationStarted, SimulationPaused
+    \item MotionStarted, MotionCompleted
+    \item DevicePicked, DevicePlaced
+    \item TransferStarted, TransferCompleted
+    \item VisionStarted, VisionCompleted
+    \item TestStarted, TestCompleted
+    \item DevicePassed, DeviceFailed
+\end{itemize}
+
+\textbf{SF-D-03:} A more complete implementation may separate the software into modules such as:
+\begin{itemize}
+    \item Domain Model
+    \item Simulation Engine
+    \item Machine Components
+    \item Machine Configuration
+    \item Visualization
+    \item External API
+    \item Application
+    \item Automated Tests
+\end{itemize}
+
+\textbf{SF-E-02:} The primary area of the application should display the simulated test handler using a graphics or game engine.
+
+Graphical representation should allow:
+\begin{itemize}
+    \item Major machine components
+    \item Device locations
+    \item Test cookies
+    \item Moving mechanisms
+    \item Station states
+    \item Storage occupancy
+\end{itemize}
+
+\textbf{SF-F-01:} The system should allow for simulation control API operations:
+\begin{itemize}
+    \item \texttt{StartSimulation()}
+    \item \texttt{PauseSimulation()}
+    \item \texttt{ResumeSimulation()}
+    \item \texttt{StopSimulation()}
+    \item \texttt{ResetSimulation()}
+    \item \texttt{SetSimulationSpeed()}
+\end{itemize}
+
+\textbf{SF-F-02:} The system should allow for machine query API and machine command API operations.
+
+Machine Queries:
+\begin{itemize}
+    \item \texttt{GetMachineState()}
+    \item \texttt{GetComponentState()}
+    \item \texttt{GetStorageOccupancy()}
+\end{itemize}
+
+Machine Commands:
+\begin{itemize}
+    \item \texttt{MoveDevice()}
+    \item \texttt{MoveMechanism()}
+    \item \texttt{StartStation()}
+\end{itemize}
+
+\textbf{SF-F-03:} The system should allow for Device query API operations.
+\begin{itemize}
+    \item \texttt{GetDevice()}
+    \item \texttt{GetDeviceLocation()}
+    \item \texttt{GetDeviceHistory()}
+\end{itemize}
+
+\subsubsection{Data Requirements}
+
+\textbf{SF-C-03:} A requirement of the project is to make the machine definition configurable rather than hard-coded.
+
+A configuration file could define:
+\begin{itemize}
+    \item Stations
+    \item Mechanisms
+    \item Storage
+    \item Device locations
+    \item Permitted Transfer Paths
+    \item Process times
+    \item Graphical positions
+\end{itemize}
+
+A configuration-driven implementation is required to allow the same software frameworks to represent multiple handler designs.
+
+\subsection{Non-functional Requirements}
+
+\subsubsection{Product: Usability Requirements}
+
+\textbf{SP-01-01:} The graphical engine must be able to display the graphical model without any visual obstruction, distortion, or loss in fidelity while maintaining the intended resolution, proportions and visual details.
+\begin{itemize}
+    \item Prevent objects from clipping into each other.
+    \item Scaling with different resolutions.
+\end{itemize}
+
+\textbf{SP-01-02:} The project does not require the use of 3D graphics. A high-quality 2D graphical representation is sufficient and may be preferable.
+
+\subsubsection{Product: Performance Requirements}
+
+\textbf{SP-02-01:} The graphical engine must be able to accurately represent the pick-and-place handler operations. It shall mirror the timing and visual action of the components.
+\begin{itemize}
+    \item The system events are handled correctly.
+    \item Component states should react in a timely manner to events.
+    \item Prevent latency between core C\# modeling and Godot engine.
+\end{itemize}
+
+\subsubsection{Product: Availability / Reliability / Security}
+
+\textbf{SP-03-01:} The UI for configuring the automated test system shall be reliable in placing components in open slots. It should appropriately handle any placement that is infeasible. The system should allow for JSON validation schema.
+\begin{itemize}
+    \item Components should not be allowed to be placed outside of the system.
+    \item Components shall not be overlapping with other components.
+    \item Packages should follow logical routes.
+    \item Error messaging for erroneous placements.
+\end{itemize}
+
+\subsubsection{Organizational: Development Requirements}
+
+\textbf{SO-01-01:} The visualization does not need to reproduce the mechanical CAD design of the actual machine. The visualization should accurately represent the components but does not require exact modeling of physical components of the automated test handler.
+
+\subsubsection{Organizational: Operational Requirements}
+
+\textbf{SO-02-01:} The simulator shall support moving a cookie sample from one valid location to another. Each location should validate the incoming package as per operational requirements of the automated test system. The simulation shall prevent the package from being transferred when the destination is invalid or the transfer would violate real-world operational logic.
+\begin{itemize}
+    \item Movement: Package can move between valid locations.
+    \item Validation: The destination validates if it can accept incoming packages.
+    \item Failure Handling: Simulation should be able to handle unsafe or invalid transfers.
+\end{itemize}
+
+\subsubsection{Organizational: Environmental Requirements}
+
+\textbf{SO-03-01:} The graphical engine and backend (C\#) should be lightweight enough to be portable to a range of computer systems. The simulation should be portable across different systems due to variance in capacity regarding CPU, RAM, and storage.
+
+\subsubsection{External: Legislative Requirements on Safety/Security}
+
+\textbf{SE-02-01:} The system shall validate memory access and data operations to prevent invalid memory access, buffer overflows, and data corruption during simulation execution.
+
+\subsubsection{External: Cultural and Social Requirements}
+
+No project-specific cultural or social requirements have been identified at this stage. The application is intended for technical personnel operating within an engineering environment. Localization and region-specific adaptations are outside the current project scope.
+
+\subsubsection{External: Interoperability Requirements}
+
+\textbf{SE-01-01:} A requirement of the project is to make the machine definition configurable rather than hard-coded. Configuration shall also allow for API interfaces to allow the system to take file inputs and output the desired system.
+\begin{itemize}
+    \item JSON Parsing
+    \item File I/O API
+    \item Configuration API
+    \item Validation API
+\end{itemize}
+
+\section{Requirements Trace Table}
+
+\subsection{Non-Functional Requirements}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{User Requirements} & \textbf{System Requirements} \\
+\midrule
+UE-01 & SE-01-01 \\
+UE-02 & SE-02-01 \\
+UO-01 & SO-01-01 \\
+UO-02 & SO-02-01 \\
+UO-03 & SO-03-01 \\
+UP-01 & SP-01-01, SP-01-02 \\
+UP-02 & SP-02-01 \\
+UP-03 & SP-03-01 \\
+\bottomrule
+\end{tabular}
+\caption{Non-functional Requirement Mappings.}
+\label{tab:nfr-trace}
+\end{table}
+
+\subsection{Functional Requirements}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{User Requirements} & \textbf{System Requirements} \\
+\midrule
+UF-A & SF-A-02, SF-A-03 \\
+UF-B & SF-B-01, SF-B-02, SF-B-03 \\
+UF-C & SF-C-01, SF-C-02, SF-C-03 \\
+UF-D & SF-D-01, SF-D-02, SF-D-03 \\
+UF-E & SF-E-02 \\
+UF-F & SF-F-01, SF-F-02, SF-F-03 \\
+\bottomrule
+\end{tabular}
+\caption{Functional Requirement Mappings.}
+\label{tab:fr-trace}
+\end{table}

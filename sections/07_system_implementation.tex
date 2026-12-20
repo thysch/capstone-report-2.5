@@ -1,0 +1,152 @@
+\chapter{System Implementation}
+
+\section{Programming Languages \& Tools}
+
+We plan to use a combination of C\# and GDScript within Godot to create the digital twin. C\# will be used for the simulation layer, and GDScript will be used for the GUI and simulation visuals. The simulation layer will concern the input files, machine logic, simulation math, and output data. C\# is ideal for this because it runs very fast compared to GDScript due to it being compiled JIT, whereas GDScript is interpreted.
+
+GDScript will be used for the User Interface and graphics. Godot Script has convenient methods for UI elements which will allow us to call C\# methods in the simulation layer. To link the C\# simulation output data to the View and ViewModel layers, we can make use of signals\textsuperscript{4} in GDScript [4]. We also plan to use JSON to store all configuration files such as the app settings file, machine recipe files, and results files.
+
+\section{Coding Conventions}
+
+In general, we will be following the Google Style Guide for C\#.
+
+\begin{itemize}
+    \item Class names should be capitalized in PascalCase.
+    \item Local variables should be written in camelCase.
+    \item Variables and fields that can be made const should always be made const.
+\end{itemize}
+
+While comments are important, proper naming of variables and arguments is preferred to keep code self documenting [1].
+
+Each method should have a comment immediately preceding it that explains what it does using the implied ``This method\ldots'', e.g.\ ``Opens the file'' instead of ``Open the file''. Any inputs / outputs should be listed, as well as whether the arguments can be null.
+
+Variables should be named in a way that is descriptive enough to explain what they are used for.
+
+Any complicated or tricky blocks of code should have a comment before them.
+
+\section{Code Version Control}
+
+We will be using Git and Github for version control. Godot lacks a built-in terminal similar to some other IDEs, so version control is managed from the system terminal. All Godot files are stored as text files, so the entire project including the Node hierarchy can be saved to Git.
+
+Currently we are developing prototypes on a private Github repo, but eventually we will likely transition to using a repo primarily owned by the sponsor.
+
+\section{Implementation Alternatives \& Decision Rationale} \label{alternatives}
+
+\subsection{Configuration Hierarchy and Settings Organization}
+
+As the software has developed, the increasing number of configurable parameters introduces challenges in organizing the user interface. Some parameters apply to the application as a whole, while others apply to the current simulation, a group of components, or an individual component. 
+
+
+Three main strategies are available for addressing this issue. The first strategy is to provide a centralized settings menu. This would provide a single location for configuration, but has limited usability due to the large number of configurable parameters. A centralized settings menu will be reserved for Application and Simulation level parameters, such as Light/Dark mode, or the number of starting trays. These should be located in separate tabs to distinguish between App settings and Machine settings.
+
+
+The second strategy is to have individual configurations for each component. This is intuitive, but introduces redundancy in the user experience when multiple components require editing in order to achieve a consistent behavior.
+
+
+The third strategy is to have a hierarchical configuration system where components share common profiles, but the user is also able to edit singular components if desired. For example, the user may wish to change motion profiles for a group of components, such as tray loaders or pickers. The typical case is that users would want to change parameters for groups of components simultaneously, but more advanced users may wish to experiment with unique components like a high speed input tray loader. 
+
+
+Ultimately, we will be applying all 3 strategies on a case by case basis for each parameter to create a design tool that is intuitive but highly customizable.
+
+\subsection{Component Positioning Dependencies}
+
+Many components share implicit dependencies with other components. For example, moving one of the shuttle rails may require moving the output picker, the test site arms, and these movements may then affect other components. This presents one of the greatest challenges of the project which must be overcome in order to create a useful design tool.
+
+
+To address this issue, there are 3 main design alternatives. The first approach is to use absolute positioning as we have been doing. This is simple to implement and provides absolute freedom for the user, but it is very easy to create invalid configurations and requires manual realignment of components after a change.
+
+
+The second approach is to use a parent-child relationship, where certain components are grouped and child components maintain their position relative to the parent. This simplifies some of the repositioning problems, but does not address dependencies between separate assemblies.
+
+
+A third approach is to apply a constraint-based positioning system. This would apply certain rules to the simulation to interpret the user’s edits into a cascading chain of edits. For example, we may have a rule that says “A shuttle must always remain centered on its rail”, as well as another rule that says “All shuttles must be the same size”. Adjusting the size of one shuttle would then alter its position relative to the rail, as well as change the size of all other shuttles. This approach is promising since it reduces invalid configurations, but may introduce unexpected or unwanted constraints to the user design space.
+
+
+Based on preliminary evaluation, we will likely choose a hybrid positioning system that makes use of parent-child relationships, constraints, and dependency validation. Components would be organized into assemblies, with explicit relationships between assemblies. Moving or resizing a component might automatically correct the configuration, or it may only display a warning that the current configuration is invalid. 
+
+
+Ultimately, the components must know their relationships to other components such as physical attachments, spatial relationships, and which other components they interact with. A picker should be able to be simply told “Pick from InputTray1, Place onto Shuttle1”, then the simulation can determine the required coordinates and travel distances in order to plan the simulation. The final implementation of this approach remains subject to further investigation and prototype testing. 
+
+
+\subsection{Support new machine configurations and component types}
+
+The current simulator represents a specific dual-rail handler. In order to support a variety of machine configurations, we will need to support a wide variety of components commonly found in cookie test handlers. For example, different rail/shuttle configurations could include a single rail with multiple independently moving shuttles, or a single rail with a single shuttle. There are also entirely new machine types used in some handlers such as robotic arms, or rotating carousel systems. 
+
+Supporting these configurations could be achieved by including multiple stock component types to choose from, or allowing users to create their own components from a few different templates. We will likely implement a combination of both approaches. Components could contain configurable parameters such as the number of shuttles and whether the shuttles are independently moving or linked together. The user could choose from a set of "stock" components, or create their own from a template. In order to support component templates, we will need to implement a way to save and load component configurations. We will also need to consider which component parameters should be configurable in order to support a wide variety of machine configurations. 
+
+\section{Consistency of Code Implementation on Chosen Design}
+
+\subsection{Hierarchical Settings Implementation}
+
+To address the problem of the settings configuration hierarchy, the following code is used to assign included stock motion profiles to similar components. The first dictionary stores the list of reusable motion profiles. The second dictionary is used to store the relationship between individual components and their assigned profiles.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{images/image64.png}
+\caption{Motion Profile Code Example.}
+\label{fig:implementation1}
+\end{figure}
+
+This demonstrates a partial consistency with the selected design. Component-specific parameters are accessed through a property inspector in the right sidebar. However, shared motion profiles are accessed through the main settings window in a ``Motion'' tab. This solution may require further refinement, since a user would likely expect a component's motion profile to be edited from the component inspection window. This illustrates the problem of hierarchical settings, since if a user edits the motion profile of one component, it may change a shared motion profile used by multiple components.
+
+\subsection{Component Positioning Dependencies Implementation}
+
+Currently, articulating the dependencies between components is a work in progress. We have implemented a few examples of parent-child relationships between components, as well as relative positioning for the dual-shuttle rail system.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{images/image25.png}
+\caption{Component Positioning Code Example.}
+\label{fig:implementation2}
+\end{figure}
+
+The dual shuttle rail contains 2 shuttles which can move between 3 positions: Loading, Testing, or Unloading. The ``Dock'' is always located at one end of the rail, or in the center. This code demonstrates the Dock's position being dynamically calculated when the rail is moved. For example, a rail length of 540mm produces dock positions at $(0 \times 540 / 2) = 0$\,mm (Index 0 - Loading), $(1 \times 540 / 2) = 270$\,mm (Index 1 - Testing), or $(2 \times 540 / 2) = 540$\,mm (Index 2 - Unloading).
+
+\section{Analysis of Key Algorithms}
+
+\subsection{Algorithm 1: Pickup Planning}
+
+The input picker contains eight independent nozzles which are arranged in 4 rows and 2 columns. The current tray design uses 8 rows and 17 columns. The objective of the picker planning algorithm is to pick up all cookies in the smallest number of trips, while reducing unnecessary movements.
+
+Option A: Row scan
+
+Row scan is the simplest and most intuitive algorithm. The picker examines the tray in a set order and picks up any present devices.
+
+\subsection{Algorithm 2: Motion Profiles}
+
+The trapezoidal profile accelerates at a constant rate. It maintains velocity when distance permits and it then decelerates. This motion profile is suitable for tray slides and less sensitive mechanical movements. The S-curve profile gradually introduces and removes acceleration using jerk limits, producing smooth movement and transitions. The S-curve movement profile is suited for pickers, shuttle rails and test arms. There are shared motion profiles for multiple components with adjustable speed from 10\% to 200\%. Components are assigned motion profiles to allow for physics based motion within the simulation. Each unique component has their own values for velocity, acceleration, deceleration and jerk movements.
+
+Depending on the circumstances accelerate and position of the components:
+\begin{enumerate}
+    \item Full acceleration is achievable when movement allows for sufficient velocity.
+    \item Full acceleration cannot be achieved for shorter movements, which deceleration is needed earlier before reaching its new position.
+\end{enumerate}
+
+\subsection{Algorithm 3: Concurrent Scheduling}
+
+The original simulation performed many machine operations sequentially. This resulted in unnecessary idle time because independent components were prevented from moving simultaneously. This was solved by introducing the concept of prerequisites for each device movement, rather than following a sequential plan.
+
+\textbf{Old implementation}
+\begin{verbatim}
+If cycle start:
+   Move picker to input tray
+   Pick up devices
+   Shuttle1 moves to input position
+   Move picker to Shuttle1
+   Place devices from picker
+\end{verbatim}
+
+\textbf{New implementation:}
+\begin{verbatim}
+If trays are still in input tray:
+    Move picker to input tray
+    Pick up devices
+    Move picker to shuttle 1
+    Wait for shuttle 1 to be at input position
+    Place devices from picker
+\end{verbatim}
+
+\enlargethispage{2\baselineskip}
+Creating dependencies for each component improved the processing time for a single tray from $\sim$90 seconds to around 50 seconds, which brings the simulation closer to the representation of the physical machine. However, this has the downside of increasing the complexity of implementation for component scheduling. Each component must have its dependencies clearly defined to prevent unrealistic or hazardous machine behavior.
+
+More configurable optimizations and dependencies are being explored to further shorten the cycle time, with the goal of allowing the user to find their own new optimizations.
