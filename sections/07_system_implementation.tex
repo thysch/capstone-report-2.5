@@ -4,7 +4,7 @@
 
 We plan to use a combination of C\# and GDScript within Godot to create the digital twin. C\# will be used for the simulation layer, and GDScript will be used for the GUI and simulation visuals. The simulation layer will concern the input files, machine logic, simulation math, and output data. C\# is ideal for this because it runs very fast compared to GDScript due to it being compiled JIT, whereas GDScript is interpreted.
 
-GDScript will be used for the User Interface and graphics. Godot Script has convenient methods for UI elements which will allow us to call C\# methods in the simulation layer. To link the C\# simulation output data to the View and ViewModel layers, we can make use of signals\textsuperscript{4} in GDScript. We also plan to use JSON to store all configuration files such as the app settings file, machine recipe files, and results files.
+GDScript will be used for the User Interface and graphics. Godot Script has convenient methods for UI elements which will allow us to call C\# methods in the simulation layer. To link the C\# simulation output data to the View and ViewModel layers, we can make use of signals\textsuperscript{4} in GDScript [4]. We also plan to use JSON to store all configuration files such as the app settings file, machine recipe files, and results files.
 
 \section{Coding Conventions}
 
@@ -16,7 +16,7 @@ In general, we will be following the Google Style Guide for C\#.
     \item Variables and fields that can be made const should always be made const.
 \end{itemize}
 
-While comments are important, proper naming of variables and arguments is preferred to keep code self documenting.
+While comments are important, proper naming of variables and arguments is preferred to keep code self documenting [1].
 
 Each method should have a comment immediately preceding it that explains what it does using the implied ``This method\ldots'', e.g.\ ``Opens the file'' instead of ``Open the file''. Any inputs / outputs should be listed, as well as whether the arguments can be null.
 
