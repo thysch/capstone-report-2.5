@@ -79,7 +79,7 @@
 \contentsline {section}{\numberline {7.4}Implementation Alternatives \& Decision Rationale}{42}{section.7.4}%
 \contentsline {subsection}{\numberline {7.4.1}Configuration Hierarchy and Settings Organization}{42}{subsection.7.4.1}%
 \contentsline {subsection}{\numberline {7.4.2}Component Positioning Dependencies}{42}{subsection.7.4.2}%
-\contentsline {subsection}{\numberline {7.4.3}Support new machine configurations and component types}{43}{subsection.7.4.3}%
+\contentsline {subsection}{\numberline {7.4.3}Supporting new machine configurations and component types}{43}{subsection.7.4.3}%
 \contentsline {section}{\numberline {7.5}Consistency of Code Implementation on Chosen Design}{43}{section.7.5}%
 \contentsline {subsection}{\numberline {7.5.1}Hierarchical Settings Implementation}{43}{subsection.7.5.1}%
 \contentsline {subsection}{\numberline {7.5.2}Component Positioning Dependencies Implementation}{44}{subsection.7.5.2}%
